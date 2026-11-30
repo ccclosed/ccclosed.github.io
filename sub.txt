@@ -1,11 +1,15 @@
-#profile-title: ⚡ VPN · 30.11 · до 25 Мбит/с
+#profile-title: ⚡ VPN · 30.11 · до 22 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 30.11: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://d300b913-0df9-47f9-a3eb-fec6bb879872@57.129.131.200:4443?security=none&type=tcp&encryption=none#🇬🇧 Великобритания · Бексли · 25 Мбит/с · TLS · ✅RU
-vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@de2-gvky6v.vpvr4ib84nuv6hdkt.ru:3430?alpn=h2&fp=firefox&security=tls&serviceName=grpc&sni=de2-gvky6v.vpvr4ib84nuv6hdkt.ru&type=grpc#🇳🇱 Нидерланды · Eygelshoven · 19 Мбит/с · TLS · ✅RU
-vless://86baf393-1d50-44f2-ad6e-0bf0089fd334@2.26.224.36:2098?type=xhttp&security=tls&fp=firefox&sni=ie1.vpsphones.site&path=/y64dg77dnk7xzr5k#🇮🇪 Ирландия · Dublin · 1 Мбит/с · TLS · ✅RU
-vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&path=%252F%25252Fworryfree&host=sg-vless-ws.bypass.id#🌐 ? · 11 Мбит/с · TLS
-vless://cc05513b-39fb-2d7c-4adb-9235906eedb8@104.17.24.19:2053?security=tls&type=ws&headerType=none&encryption=none&path=%2Fd0420e4972&host=demsnp.welnax.ir&heartbeatPeriod=30&sni=demsnp.welnax.ir&fp=chrome&alpn=http%2F1.1&fragment=10-30%2C5-15%2Ctlshello#🌐 ? · 0 Мбит/с · TLS
-vless://5926b943-4538-4354-9eb6-716d5cae1aca@rehale.karzino-connected.com:8502?encryption=none&flow=xtls-rprx-vision&type=tcp&security=tls&sni=rehale.karzino-connected.com&fp=chrome&alpn=h2,http/1.1#🌐 ? · 0 Мбит/с · TLS
+hy2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com:443?sni=0fd83b77-tmm5c0-tuklme-ueq.nw4.hyhuawei.com#🇭🇰 Гонконг · Central · 22 Мбит/с · QUIC · ✅RU
+hysteria2://56722b23-ac9f-4fa9-aed1-5893e435aa8f@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#🇩🇪 Германия · Франкфурт · 21 Мбит/с · QUIC · ✅RU
+vmess://eyJ2IjogIjIiLCAicHMiOiAiXHUwNjQ2XHUwNjI3XHUwNjQ1XHUwNjM0XHUwNjJlXHUwNjM1IFx1ZDgzY1x1ZGZmM1x1ZmUwZiB8IEBHZXRYQ29uZmlnIHwgIzE0OTEwIiwgImFkZCI6ICJ0b2JhZ28tY29tcGFuaW9uLXRvb2xib3gtaGFuc2VuLnRyeWNsb3VkZmxhcmUuY29tIiwgInBvcnQiOiAiNDQzIiwgImlkIjogIjJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYSIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICJub25lIiwgImhvc3QiOiAidG9iYWdvLWNvbXBhbmlvbi10b29sYm94LWhhbnNlbi50cnljbG91ZGZsYXJlLmNvbSIsICJwYXRoIjogIi8yYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEtdm0iLCAidGxzIjogInRscyIsICJzbmkiOiAidG9iYWdvLWNvbXBhbmlvbi10b29sYm94LWhhbnNlbi50cnljbG91ZGZsYXJlLmNvbSJ9#🇭🇰 Гонконг · Гонконг · 21 Мбит/с · VMESS · ✅RU
+vmess://eyJhZGQiOiAicGlzaGFtYmFrdS5ob3Jtb3ptb2JpbGUxMC5pciIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZGM4ZGNkNGItMDM0NC00ZWYwLTljYzktZjJmNWI4YmM1Zjc3IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiNjE0MDkiLCAicHMiOiAiQEdvemFyZ2FoQXphZHzwn4eu8J+HtyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiIsICJ2Y24iOiAiIn0=#🇮🇷 IR · Tehran · 19 Мбит/с · VMESS · ✅RU
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?insecure=1&sni=vpn-us-004.fastervpn.world#🇺🇸 США · Колумбус · 11 Мбит/с · QUIC · ✅RU
+hy2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.152.104:443?insecure=1&sni=www.bing.com#🇰🇷 Корея · Incheon · 1 Мбит/с · QUIC · ✅RU
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@nl.alpheratzz.org:8443?alpn=h2&flow=xtls-rprx-vision&fp=firefox&host=nl.alpheratzz.org&path=%2F&security=tls&sni=api-v1-6b09ce88.vmagnum.win&type=tcp#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS · ✅RU
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.163:8443?flow=xtls-rprx-vision&fp=edge&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🌐 ? · 0 Мбит/с · TLS · ✅RU
+vless://109fe686-024c-48cf-8f74-6a8e938a0464@91.107.190.225:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=24c-48cf-8-de-d.vitaminp.ir#🌐 ? · 0 Мбит/с · TLS
+vless://8344360f-0349-4784-a19f-33fd92e89389@104.21.76.96:443?mode=gun&security=tls&encryption=none&insecure=0&fp=chrome&type=grpc&serviceName=v3-direct&allowInsecure=0&sni=sync.2ml.bid#🌐 ? · 0 Мбит/с · TLS
