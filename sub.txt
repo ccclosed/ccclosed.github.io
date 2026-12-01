@@ -1,25 +1,18 @@
-#profile-title: ⚡ VPN · 01.12 · до 55 Мбит/с
+#profile-title: ⚡ VPN · 01.12 · до 44 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 01.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://7ac84115-6107-47ff-a9f1-e4a9275cfaa0@cdn-waw.edgeptr.org:8080?path=%2F&security=none&encryption=none&type=ws#🇵🇱 Польша · Варшава · 55 Мбит/с · TLS · ✅RU
-vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@nl2-ykb86k.vpvr4ib84nuv6hdkt.ru:3103?type=grpc&security=tls&fp=firefox&sni=nl2-ykb86k.vpvr4ib84nuv6hdkt.ru&serviceName=grpc#🇺🇸 США · Орем · 45 Мбит/с · TLS · ✅RU
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@dry-snowflake-b29f.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=qq&host=dry-snowflake-b29f.vpnetwork3567.workers.dev&alpn=http/1.1#🇲🇩 Молдова · Chisinau · 36 Мбит/с · TROJAN · ✅RU
-trojan://S4cU49zR9bfB1BPn1WHdU9oWSa__zD0g@185.86.147.19:9444?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#🇳🇱 Нидерланды · Амстердам · 35 Мбит/с · TROJAN · ✅RU
-trojan://y7crJUuoHQHxwuAbhPwAEcM8J_A4VG0s@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#🇵🇱 Польша · Варшава · 30 Мбит/с · TROJAN · ✅RU
-hy2://989aa406-ea9b-11ef-97da-f23c91cfbbc9@12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com:443?sni=12e4d2e3-tmm5c0-tnhx9s-1rnrp.hk3.hyhuawei.com#🌐 ? · 20 Мбит/с · QUIC · ✅RU
-hy2://51362ab6-b5e6-11ea-ad28-f23c913c8d2b@a8ce7db4-tpneo0-u6ibws-wujn.hk3.hyhuawei.com:443?insecure=1&sni=a8ce7db4-tpneo0-u6ibws-wujn.hk3.hyhuawei.com#🌐 ? · 20 Мбит/с · QUIC · ✅RU
-hy2://92bd8c68-6434-11ee-b644-f23c91cfbbc9@211220a2-tpneo0-u7lsyt-1khwf.hk3.hyhuawei.com:443?insecure=1&sni=211220a2-tpneo0-u7lsyt-1khwf.hk3.hyhuawei.com#🌐 ? · 19 Мбит/с · QUIC · ✅RU
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 США · Лос-Анджелес · 18 Мбит/с · TROJAN · ✅RU
-vmess://eyJhZGQiOiJzZy12bS41NTc3NDcyLnh5eiIsImFpZCI6MCwiaG9zdCI6IiIsImlkIjoiMzY3ZDFiMWMtNjViMC00YjZjLWE5NjktNmVhYmM2NmU1ODI0IiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLWFyZ28iLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwOEVERjAiLCJzbmkiOiIiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇸🇬 Сингапур · Сингапур · 18 Мбит/с · VMESS · ✅RU
-vmess://eyJhZGQiOiIxNzIuMTA0LjE3My4xMzQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjM4MTFiMjRhLWU0MWEtNDZlZS1iNDc3LWE5ODIwOWJlMDdiMSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJTRyDwn4e48J+HrCB8IEBSYXlkaWthbHggfCBFMUZGQ0MiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🇸🇬 Сингапур · Сингапур · 18 Мбит/с · VMESS · ✅RU
-vmess://eyJ2IjoiMiIsInBzIjoiU0cg8J+HuPCfh6wgfCBAUmF5ZGlrYWx4IHwgQzQwNzVBIiwiYWRkIjoibnNnMS5hbnljby52aXAiLCJwb3J0IjoiNDQzIiwiaWQiOiIzODExYjI0YS1lNDFhLTQ2ZWUtYjQ3Ny1hOTgyMDliZTA3YjEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCJ9#🇸🇬 Сингапур · Сингапур · 17 Мбит/с · VMESS · ✅RU
-vless://05f53797-bd04-4006-8a78-41c071e67837@108.138.26.63:80?security=none&type=ws&path=%2Ftikvpn2%2F&host=d27g7kjkk3cw22.cloudfront.net&packetEncoding=xudp#🇹🇭 Таиланд · Thap Sakae · 17 Мбит/с · TLS · ✅RU
-vless://978d2a58-bd01-4b61-b953-dc8e66728460@hw8.iranichergh.com:993?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&fp=chrome&type=ws&sni=hw8.iranichergh.com.#🇩🇪 Германия · Frankfurt Am Main · 9 Мбит/с · TLS · ✅RU
+vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=chrome&type=ws&allowInsecure=0&sni=hw8.iranichergh.com.#🇩🇪 Германия · Frankfurt Am Main · 44 Мбит/с · TLS · ✅RU
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 США · Лос-Анджелес · 26 Мбит/с · TROJAN · ✅RU
+hy2://2e42c1ee-aaaa-11ec-bb74-f23c9164ca5d@a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com:443?sni=a91af2af-tmm5c0-twnp5a-ahsb.hk3.hyhuawei.com#🌐 ? · 21 Мбит/с · QUIC · ✅RU
+trojan://S4cU49zR9bfB1BPn1WHdU9oWSa__zD0g@185.86.147.19:9444?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#🇳🇱 Нидерланды · Амстердам · 21 Мбит/с · TROJAN · ✅RU
+hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com:443?sni=63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com#🌐 ? · 20 Мбит/с · QUIC · ✅RU
+hy2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com:443?insecure=1&sni=1749fd7b-tnlc00-u6l8xy-g43g.hk3.hyhuawei.com#🌐 ? · 19 Мбит/с · QUIC · ✅RU
+hy2://9bfd0dde-957e-11ec-a8bf-f23c91cfbbc9@3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com:443?insecure=1&sni=3e40c275-tpneo0-ttyyk7-1h0r9.hk3.hyhuawei.com#🇭🇰 Гонконг · Tai Shui Hang · 10 Мбит/с · QUIC · ✅RU
+hy2://ea93064c-176c-11f0-885d-f23c91cfbbc9@4ec67e65-tpneo0-tpolhi-1rgxu.hk3.hyhuawei.com:443?insecure=1&sni=4ec67e65-tpneo0-tpolhi-1rgxu.hk3.hyhuawei.com#🇭🇰 Гонконг · Tai Shui Hang · 10 Мбит/с · QUIC · ✅RU
+hy2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com:443?insecure=1&sni=00cd2fb5-tpneo0-u6diit-1rfon.hk3.hyhuawei.com#🇭🇰 Гонконг · Tai Shui Hang · 10 Мбит/с · QUIC · ✅RU
+vmess://eyJhZGQiOiIxNzIuMTA0LjE3My4xMzQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjM4MTFiMjRhLWU0MWEtNDZlZS1iNDc3LWE5ODIwOWJlMDdiMSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJTRyDwn4e48J+HrCB8IEBSYXlkaWthbHggfCBFMUZGQ0MiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🇸🇬 Сингапур · Сингапур · 2 Мбит/с · VMESS · ✅RU
+vmess://eyJ2IjoiMiIsInBzIjoiU0cg8J+HuPCfh6wgfCBAUmF5ZGlrYWx4IHwgQzQwNzVBIiwiYWRkIjoibnNnMS5hbnljby52aXAiLCJwb3J0IjoiNDQzIiwiaWQiOiIzODExYjI0YS1lNDFhLTQ2ZWUtYjQ3Ny1hOTgyMDliZTA3YjEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCJ9#🇸🇬 Сингапур · Сингапур · 2 Мбит/с · VMESS · ✅RU
 hysteria2://f282112b-3220-4b07-8d93-fffc35b73e74@50.7.177.199:8444?sni=adam-net3.neurokits.online#🇳🇱 Нидерланды · Halfweg · 2 Мбит/с · QUIC · ✅RU
-trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@gta.xelviro.ir:2087?path=/wss&security=tls&alpn=http/1.1&insecure=0&host=gtavi.xelviro.ir&fp=firefox&type=ws&allowInsecure=0&sni=gtavi.xelviro.ir#🇳🇱 Нидерланды · Амстердам · 2 Мбит/с · TROJAN · ✅RU
-vmess://eyJhZGQiOiIxMDQuMjYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJwcyI6IvCfjJAgaHR0cHM6Ly90Lm1lL0NvbmZpZ3NEdWtlIFZNRVNTLVhYIiwic2N5IjoiYXV0byIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIn0#🇺🇸 США · St Louis · 1 Мбит/с · VMESS · ✅RU
-vmess://eyJhZGQiOiIxMjkuMTU0LjYxLjE5NiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiaWQiOiJhOTE1YjFkNi1jZjI4LTRkYzgtZTRiNC1lMDljNDhjMzdlYzAiLCJuZXQiOiJ0Y3AiLCJwb3J0Ijo4MDAsInBzIjoiS1Ig8J+HsPCfh7cgfCBAUmF5ZGlrYWx4IHwgN0U4Nzk4Iiwic2N5IjoiYXV0byIsInRscyI6Im5vbmUiLCJ0eXBlIjoiIiwidiI6IjIiLCJuYW1lIjoiS1Ig8J+HsPCfh7cgfCBAUmF5ZGlrYWx4IHwgN0U4Nzk4In0=#🇰🇷 Корея · Chuncheon · 4 Мбит/с · VMESS
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.149.216:443#🇩🇪 Германия · Франкфурт · 0 Мбит/с · SS
-hy2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com:443?insecure=1&sni=4e3949c1-tpp9c0-tvvhcz-tl32.hk3.hyhuawei.com#🌐 ? · 18 Мбит/с · QUIC · ✅RU
+hysteria2://f282112b-3220-4b07-8d93-fffc35b73e74@50.7.176.238:8444?sni=adam-net3.neurokits.online#🇳🇱 Нидерланды · Halfweg · 1 Мбит/с · QUIC · ✅RU
