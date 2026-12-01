@@ -1,12 +1,10 @@
-#profile-title: ⚡ VPN · 01.12 · до 46 Мбит/с
+#profile-title: ⚡ VPN · 01.12 · до 4 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 01.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vmess://eyJhZGQiOiAicGlzaGFtYmFrdS5ob3Jtb3ptb2JpbGUxMC5pciIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNTkyZTM4MWItNDMxZi00N2E5LWJkY2MtYTMzZWViMzg3Y2I0IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiNTM1OTAiLCAicHMiOiAiXHUwNjQ2XHUwNjI3XHUwNjQ1XHUwNjM0XHUwNjJlXHUwNjM1IFx1ZDgzY1x1ZGZmM1x1ZmUwZiB8IEBHZXRYQ29uZmlnIHwgIzE1MDc0IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==#🇹🇷 Турция · Стамбул · 46 Мбит/с · VMESS · ✅RU
-trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#🇺🇸 США · Лос-Анджелес · 5 Мбит/с · TROJAN · ✅RU
+vmess://eyJhZGQiOiIxNzIuMTA0LjE3My4xMzQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjM4MTFiMjRhLWU0MWEtNDZlZS1iNDc3LWE5ODIwOWJlMDdiMSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJTRyDwn4e48J+HrCB8IEBSYXlkaWthbHggfCBFMUZGQ0MiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🌐 ? · 0 Мбит/с · VMESS · ✅RU
 vmess://eyJ2IjoiMiIsInBzIjoiU0cg8J+HuPCfh6wgfCBAUmF5ZGlrYWx4IHwgQzQwNzVBIiwiYWRkIjoibnNnMS5hbnljby52aXAiLCJwb3J0IjoiNDQzIiwiaWQiOiIzODExYjI0YS1lNDFhLTQ2ZWUtYjQ3Ny1hOTgyMDliZTA3YjEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6InRjcCIsInR5cGUiOiIiLCJ0bHMiOiJ0bHMiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCJ9#🇸🇬 Сингапур · Сингапур · 0 Мбит/с · VMESS · ✅RU
-vmess://eyJhZGQiOiIxNzIuMTA0LjE3My4xMzQiLCJhaWQiOjAsImhvc3QiOiIiLCJpZCI6IjM4MTFiMjRhLWU0MWEtNDZlZS1iNDc3LWE5ODIwOWJlMDdiMSIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJTRyDwn4e48J+HrCB8IEBSYXlkaWthbHggfCBFMUZGQ0MiLCJzbmkiOiJuc2cxLmFueWNvLnZpcCIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🇸🇬 Сингапур · Сингапур · 0 Мбит/с · VMESS · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpDWWpfVHVKU0FmZFpZNldKaGxoTV9xMm9RUXE5d2pJUg@t.shadowcrow.ir:1080#🌐 ? · 0 Мбит/с · SS · ✅RU
-trojan://S4cU49zR9bfB1BPn1WHdU9oWSa__zD0g@185.86.147.19:9444?security=tls&sni=vkc9.secured-by-tenzo.sbs&alpn=http%2F1.1&fp=edge#🌐 ? · 0 Мбит/с · TROJAN
-trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@a05.taipeicitygovernment.co.ua:3462?sni=45.32.28.232&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
+trojan://5DBEA857D0AAD6AF2D056DC38500E67E@12.217.32.106:443?sni=a7x2a06a22.boredgamings.xyz&type=tcp#🌐 ? · 4 Мбит/с · TROJAN
+vmess://eyJhZGQiOiAicGlzaGFtYmFrdS5ob3Jtb3ptb2JpbGUxMC5pciIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiNTkyZTM4MWItNDMxZi00N2E5LWJkY2MtYTMzZWViMzg3Y2I0IiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiNTM1OTAiLCAicHMiOiAiXHUwNjQ2XHUwNjI3XHUwNjQ1XHUwNjM0XHUwNjJlXHUwNjM1IFx1ZDgzY1x1ZGZmM1x1ZmUwZiB8IEBHZXRYQ29uZmlnIHwgIzE1MDc0IiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==#🇹🇷 Турция · Стамбул · 4 Мбит/с · VMESS
+trojan://QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ@195.137.226.81:2087?path=/wss&security=tls&alpn=http/1.1&insecure=0&host=gtavi.xelviro.ir&fp=firefox&type=ws&allowInsecure=0&sni=gtavi.xelviro.ir#🌐 ? · 0 Мбит/с · TROJAN
