@@ -1,12 +1,12 @@
-#profile-title: ⚡ VPN · 02.12 · до 49 Мбит/с
+#profile-title: ⚡ VPN · 02.12 · до 39 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 02.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-trojan://yKM02TDSYTA_fZCAAjsU58J8Yw_9E8sg@151.115.101.137:443?alpn=h2,http/1.1&fp=firefox&security=tls&sni=static.24ip.me#🇵🇱 Польша · Варшава · 49 Мбит/с · TROJAN · ✅RU
-hysteria2://2c01eae6-0b6a-11ee-a058-f23c91369f2d@12fbf518-tmm5c0-tzkd63-1jr1u.hk3.hyhuawei.com:443?insecure=1&sni=12fbf518-tmm5c0-tzkd63-1jr1u.hk3.hyhuawei.com#🌐 ? · 15 Мбит/с · QUIC · ✅RU
-hysteria2://55cce5a4-56b7-11ee-af82-f23c9164ca5d@5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com:443?insecure=1&sni=5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com#🌐 ? · 13 Мбит/с · QUIC · ✅RU
-hysteria2://f609abb4-ed17-11ee-9fa2-f23c9164ca5d@a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com:443?insecure=1&sni=a6edadd7-tmm5c0-txfm0f-1qxa1.hk3.hyhuawei.com#🌐 ? · 11 Мбит/с · QUIC · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCbktEWXJWV2tHbmt6dFZmamFlRnQ4VkdqQ1YyMjM4Wg==@trtn.fusetea.ir:4050#🇹🇷 Турция · Стамбул · 9 Мбит/с · SS · ✅RU
-hy2://c11ff50c-f582-11ee-94df-f23c9164ca5d@a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com:443?insecure=1&sni=a21a7d22-tpneo0-u3xqxa-1q91p.hk3.hyhuawei.com#🌐 ? · 10 Мбит/с · QUIC · ✅RU
-hysteria2://bdf3e15e-c64c-11ea-82ef-f23c9164ca5d@3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com:443?insecure=1&sni=3ad7a454-tmm5c0-tsdg75-tlhh.hk3.hyhuawei.com#🌐 ? · 10 Мбит/с · QUIC · ✅RU
+vless://fb721937-6284-00ca-9cbd-c3ba2cb66b4a@171.22.138.6:8437?security=tls&type=xhttp&path=%2Fdn%2Fxh&host=171-22-138-6.sslip.io&sni=171-22-138-6.sslip.io&fp=firefox&mode=auto#🇵🇱 Польша · Варшава · 39 Мбит/с · TLS · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCbktEWXJWV2tHbmt6dFZmamFlRnQ4VkdqQ1YyMjM4Wg==@trtn.fusetea.ir:4050#🇹🇷 Турция · Стамбул · 20 Мбит/с · SS · ✅RU
+vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@171.22.138.3:8431?security=tls&type=xhttp&path=%2Fdn%2Fxh&host=171-22-138-3.sslip.io&sni=171-22-138-3.sslip.io&fp=firefox&mode=auto#🇩🇪 Германия · Фалькенштайн · 19 Мбит/с · TLS · ✅RU
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HqPCfh6YgQ0EgfCAyNjA2OjQ3MDA6OjY4MTA6ZTc4NCIsImFkZCI6Im1haW50YWluZWQtdGhlcmVmb3JlLXB1YmxpY2F0aW9ucy10cmFuc3BvcnQudHJ5Y2xvdWRmbGFyZS5jb20iLCJwb3J0IjoiNDQzIiwiaWQiOiIyYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoibWFpbnRhaW5lZC10aGVyZWZvcmUtcHVibGljYXRpb25zLXRyYW5zcG9ydC50cnljbG91ZGZsYXJlLmNvbSIsInBhdGgiOiIvMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhLXZtIiwidGxzIjoidGxzIiwic25pIjoibWFpbnRhaW5lZC10aGVyZWZvcmUtcHVibGljYXRpb25zLXRyYW5zcG9ydC50cnljbG91ZGZsYXJlLmNvbSJ9#🇭🇰 Гонконг · Гонконг · 19 Мбит/с · VMESS · ✅RU
+vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3REEzRDgiLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0=#🌐 ? · 19 Мбит/с · VMESS
+vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 19 Мбит/с · VMESS
+vmess://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImFpZCI6MCwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4IiwicG9ydCI6IjQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNUQ5MEYxIiwic2N5IjoiYXV0byIsInNlcnZpY2VOYW1lIjoiIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==#🌐 ? · 18 Мбит/с · VMESS
