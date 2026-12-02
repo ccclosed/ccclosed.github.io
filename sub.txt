@@ -1,15 +1,12 @@
-#profile-title: ⚡ VPN · 02.12 · до 18 Мбит/с
+#profile-title: ⚡ VPN · 02.12 · до 47 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 02.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-hysteria2://55cce5a4-56b7-11ee-af82-f23c9164ca5d@5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com:443?insecure=1&sni=5e367597-tmm5c0-typ01r-1p0be.hk3.hyhuawei.com#🌐 ? · 18 Мбит/с · QUIC · ✅RU
-hy2://40e084d6-0316-11f0-90e2-f23c913c8d2b@78bc7982-tmm5c0-u0aht1-1rz5s.hk3.hyhuawei.com:443?#🌐 ? · 17 Мбит/с · QUIC · ✅RU
-hysteria2://c1785de0-212f-11ef-92aa-f23c9164ca5d@d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com:443?sni=d86b403e-tpneo0-tyn7s3-1q3dm.hk3.hyhuawei.com#🌐 ? · 16 Мбит/с · QUIC · ✅RU
-hysteria2://1e777706-a87b-424e-8aa2-ca3fa6613f59@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#🇳🇱 Нидерланды · Амстердам · 6 Мбит/с · QUIC · ✅RU
-vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#🇹🇭 Таиланд · Si Mueang Mai · 0 Мбит/с · TLS · ✅RU
-vmess://eyJhZGQiOiIxMDQuMTYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInYiOiIyIiwidHlwZSI6Im5vbmUiLCJzY3kiOiJhdXRvIiwicHMiOiJbT3BlblJheV0g8J+MkFhYLTE1MjEifQ==#🇺🇸 США · St Louis · 1 Мбит/с · VMESS
-vmess://eyJhZGQiOiIxNjIuMTU5LjE0MC4yNDUiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InYycmF5MS5kb3phcHAueHl6IiwiaWQiOiI2MDQ0MTU0OC1iNjhlLTQzYjItODE5MS1lM2I4ODRiZTRiM2MiLCJuZXQiOiJ3cyIsInBhdGgiOiIvbE1uc1pVTjQvIiwicG9ydCI6Ijg0NDMiLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDVDRDNFQiIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🇺🇸 США · St Louis · 1 Мбит/с · VMESS
-vmess://eyJhZGQiOiIxODguMTE0Ljk3LjYiLCJhaWQiOiIwIiwiYWxwbiI6Imh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0IjoiODQ0MyIsInNuaSI6InYycmF5MS5kb3phcHAueHl6IiwidGxzIjoidGxzIiwidiI6IjIiLCJ0eXBlIjoibm9uZSIsInNjeSI6ImF1dG8iLCJwcyI6IltPcGVuUmF5XSDwn4yQWFgtMTA1MyJ9#🇺🇸 США · St Louis · 0 Мбит/с · VMESS
-ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206SDN6U1FlSlFJc3p3Z1FBdjFvMUNxUT09OjMxWTVlcmxxY0RZelRIMTYwcnZmZHc9PQ==@204.10.192.26:443#🇹🇷 Турция · Стамбул · 0 Мбит/с · SS
-hy2://5acc7a7c-d7ea-11eb-8673-f23c9164ca5d@ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com:443?insecure=1&sni=ec018f24-tpneo0-u1dz9j-12hj8.hk3.hyhuawei.com#🌐 ? · 15 Мбит/с · QUIC · ✅RU
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J-HrPCfh6cgQFYySFVCSVIgfCDaqdin2YbZgduM2q8g2LHZiNiy2KfZhtmHIiwgImFkZCI6ICJ1azAxYS5hbnljby52aXAiLCAicG9ydCI6ICI0NDMiLCAiaWQiOiAiOTI0MmRkYjMtNGI1Yy00NTFlLTg5MGEtN2Q3Mjk0YTI4ZjhmIiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ3cyIsICJ0eXBlIjogIm5vbmUiLCAiaG9zdCI6ICJ3d3cuYmluZy5jb20iLCAicGF0aCI6ICIvY2NMUy9mc2xkc2VfMTkyLm0zdTgiLCAidGxzIjogInRscyIsICJzbmkiOiAidWswMWEuYW55Y28udmlwIiwgImFscG4iOiAiIiwgImZwIjogIiJ9#🇬🇧 Великобритания · London · 47 Мбит/с · VMESS · ✅RU
+hysteria2://21b04cf3-b9e1-4258-870f-263a24fdac8d@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#🇳🇱 Нидерланды · Амстердам · 30 Мбит/с · QUIC · ✅RU
+vless://fb721937-6284-0009-9cbd-c3ba2cb66b4a@171.22.138.6:8413?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-6.sslip.io&path=/dn/upgrade&host=171-22-138-6.sslip.io#🌐 ? · 25 Мбит/с · TLS · ✅RU
+vless://fb721937-6284-00cc-9cbd-c3ba2cb66b4a@171.22.138.6:8418?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-6.sslip.io&path=/dn/upgrade&host=171-22-138-6.sslip.io#🇫🇷 Франция · Paris · 22 Мбит/с · TLS · ✅RU
+vless://32a4a5ea-c444-4487-abb1-77ba7dcb9819@185.86.147.204:14443?security=tls&sni=gas.rtkdvbr.cc&alpn=http%2F1.1&fp=firefox&type=ws&path=%2Feuapws&encryption=none#🇳🇱 Нидерланды · Eygelshoven · 20 Мбит/с · TLS · ✅RU
+vless://fb721937-6284-0004-9cbd-c3ba2cb66b4a@171.22.138.6:8416?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-6.sslip.io&path=/dn/upgrade&host=171-22-138-6.sslip.io#🇨🇭 Швейцария · Zurich · 19 Мбит/с · TLS · ✅RU
+vless://fb721937-6284-0019-9cbd-c3ba2cb66b4a@171.22.138.6:8411?type=httpupgrade&security=tls&fp=firefox&sni=171-22-138-6.sslip.io&path=/dn/upgrade&host=171-22-138-6.sslip.io#🇩🇪 Германия · Фалькенштайн · 19 Мбит/с · TLS · ✅RU
