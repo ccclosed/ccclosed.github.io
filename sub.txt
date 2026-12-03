@@ -3,15 +3,12 @@
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 03.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://4b1ab3f3-aeef-4c0b-8bbb-ad77d1931472@nl1.vpnruby.com:2083?encryption=none&type=xhttp&security=reality&sni=nl1.vpnruby.com&pbk=e7ZXnWqXgc8PHxIR1LC-uplkIpKPjhYePXIZ-b0anHc&sid=87659776e116f966&fp=chrome&path=/ruby&mode=auto#🇳🇱 Нидерланды · Амстердам · 8 Мбит/с · Reality · ✅RU
-hy2://bd77bfe8-e0f3-11ec-bd7c-f23c913c8d2b@66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com:443?sni=66133e3a-tmm5c0-tmg311-141tv.hk3.hyhuawei.com#🌐 ? · 7 Мбит/с · QUIC · ✅RU
-vless://73c377c3-8c3e-4c25-84a3-e40793c17509@fi1.vpnruby.com:2083?encryption=none&type=xhttp&security=reality&sni=fi1.vpnruby.com&pbk=e7ZXnWqXgc8PHxIR1LC-uplkIpKPjhYePXIZ-b0anHc&sid=87659776e116f966&fp=chrome&path=/ruby&mode=auto#🇸🇪 Швеция · Stockholm · 6 Мбит/с · Reality · ✅RU
-hy2://f13f964e-f06c-11ec-a858-f23c91cfbbc9@833372b1-tpneo0-tt2yf5-1j61y.hk3.hyhuawei.com:443?insecure=1&sni=833372b1-tpneo0-tt2yf5-1j61y.hk3.hyhuawei.com#🌐 ? · 6 Мбит/с · QUIC · ✅RU
-hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com:443?sni=31cde195-tpneo0-trg4wh-z65w.hk3.hyhuawei.com#🌐 ? · 5 Мбит/с · QUIC · ✅RU
-vless://c8e40f7d-5d6c-4c96-8151-0582c65b5465@141.0.187.220:11443?flow=xtls-rprx-vision&fp=firefox&pbk=GPz7dacpjZ5iHT5pbZfYap1vpyt85mNKV7BVW3R92hE&security=reality&sid=26ca0f0ba115925d&sni=141.0.187.4#🇪🇪 Эстония · Таллин · 2 Мбит/с · Reality · ✅RU
-vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@132.243.65.100:48291?type=xhttp&security=reality&fp=firefox&pbk=G51OiV7RC2b0BuT9zTcI12ACO24twvT8S5J0AdAq9k0&sid=312ec8&sni=sub3.newvpnsubscribe.cfd&mode=packet-up#🇪🇪 Эстония · Таллин · 1 Мбит/с · Reality · ✅RU
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@ddddd.044444444.xyz:443?encryption=none&security=tls&sni=ddddd.044444444.xyz&alpn=h3&type=xhttp&host=ddddd.044444444.xyz&path=%2FBDKFvykLiPDbBzKme3BbUWOxeu2O&mode=auto#🇺🇸 США · Secaucus · 0 Мбит/с · TLS · ✅RU
-vless://7e68e32f-8015-4f37-9082-70e8b0b58043@43.200.6.228:443?&security=reality&flow=xtls-rprx-vision&pbk=DHOrfoin7TeRpnIoU3d6qT5Yrq3QPVFp49kApATA4iE&sid=e04a526b0b09c765&fp=chrome&sni=lh.elsa.cloud&type=tcp&headerType=none&host=lh.elsa.cloud&path=%2F#🇰🇷 Корея · Incheon · 0 Мбит/с · Reality · ✅RU
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@pp.044444444.xyz:443?encryption=none&security=tls&sni=pp.044444444.xyz&alpn=h3&type=xhttp&host=pp.044444444.xyz&path=%2FpuYU12DyuzVYKBoomq&mode=auto#🇺🇸 США · Secaucus · 0 Мбит/с · TLS
-hy2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com:443?sni=61b2ab79-tmm5c0-u1q5od-t6fv.hk3.hyhuawei.com#🌐 ? · 5 Мбит/с · QUIC · ✅RU
-hy2://a18ef18e-293a-11ef-b76e-f23c91cfbbc9@515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com:443?insecure=1&sni=515f6e39-tpneo0-u1dafb-1ro8s.hk3.hyhuawei.com#🌐 ? · 5 Мбит/с · QUIC · ✅RU
+hy2://19dd9c70-e4a5-11ed-8347-f23c9164ca5d@0c808228-tpneo0-tug19l-1go3q.hk3.hyhuawei.com:443?insecure=1&sni=0c808228-tpneo0-tug19l-1go3q.hk3.hyhuawei.com#🇭🇰 Гонконг · Kam Ying · 8 Мбит/с · QUIC · ✅RU
+hysteria2://6ddb6a68-d5f5-ca30-3943-cf0c9876d50c@bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com:443?insecure=1&sni=bff4b219-tmkao0-tnnrly-g43g.hk3.hyhuawei.com#🌐 ? · 6 Мбит/с · QUIC · ✅RU
+hy2://af7ddbb2-3567-11ec-bd7c-f23c913c8d2b@52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com:443?sni=52ce849f-tpneo0-u1q5od-t6fv.hk3.hyhuawei.com#🌐 ? · 6 Мбит/с · QUIC · ✅RU
+vless://774c9b17-929d-464a-bff6-08fa22cc5742@95.129.236.149:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fgateway%2Fv1%2Fws%2Fed538a1fa54bd54fb14352a847675357&security=tls&sni=d.nehtar.ru&type=ws#🇳🇱 Нидерланды · Enschede · 3 Мбит/с · TLS · ✅RU
+vless://ec7b8366-7003-4363-802a-9a08494ffc40@d.044444444.xyz:443?encryption=none&security=tls&sni=d.044444444.xyz&alpn=h3&type=xhttp&host=d.044444444.xyz&path=%2FpuYU12DyuzVYKBoomq&mode=auto#🇺🇸 США · Secaucus · 1 Мбит/с · TLS · ✅RU
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oo.000-3.kdns.fr#🇺🇸 США · Нью-Йорк · 1 Мбит/с · TLS · ✅RU
+vless://d3dafcbe-4349-45cd-9c98-917df4c66e12@kp09bn7y.easyiran.org:8443?path=%2F&security=tls&encryption=none&insecure=0&host=kp09bn7y.easyiran.org&fp=chrome&type=ws&allowInsecure=0&sni=kp09bn7y.easyiran.org#🌐 ? · 1 Мбит/с · TLS · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjdzZOMG9sUzZNWFJoNE5vdkJFU3VZMTJfc1NPVjVTRQ==@206.1.103.78:80#🇹🇷 Турция · Стамбул · 0 Мбит/с · SS · ✅RU
+vless://d3dafcbe-4349-45cd-9c98-917df4c66e12@45.77.53.182:8443?type=ws&security=tls&fp=firefox&sni=kp09bn7y.easyiran.org&host=kp09bn7y.easyiran.org&encryption=none#🇩🇪 Германия · Франкфурт · 1 Мбит/с · TLS
