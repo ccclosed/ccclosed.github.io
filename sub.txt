@@ -1,14 +1,12 @@
-#profile-title: ⚡ VPN · 03.12 · до 17 Мбит/с
+#profile-title: ⚡ VPN · 03.12 · до 18 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 03.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vmess://eyJhZGQiOiJjb250aW5lbnQtdXJ3LWNhcmliYmVhbi1yZXNwZWN0aXZlLnRyeWNsb3VkZmxhcmUuY29tIiwiYWlkIjoiMCIsImhvc3QiOiJjb250aW5lbnQtdXJ3LWNhcmliYmVhbi1yZXNwZWN0aXZlLnRyeWNsb3VkZmxhcmUuY29tIiwiaWQiOiIyYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhLXZtIiwicG9ydCI6IjQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNDMzNDM5Iiwic2N5IjoiYXV0byIsInNuaSI6ImNvbnRpbmVudC11cnctY2FyaWJiZWFuLXJlc3BlY3RpdmUudHJ5Y2xvdWRmbGFyZS5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇭🇰 Гонконг · Гонконг · 17 Мбит/с · VMESS · ✅RU
-hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com:443?sni=3c9aeca5-tpp9c0-tq2wks-zn8y.hk3.hyhuawei.com&path=%2f&allow_insecure=1#🌐 ? · 15 Мбит/с · QUIC · ✅RU
-hysteria2://e1dee7c0-cff7-11eb-a8bf-f23c91cfbbc9@6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com:443?sni=6162db56-tpneo0-tqdv24-19xg1.hk3.hyhuawei.com&path=%2f&allow_insecure=1#🌐 ? · 13 Мбит/с · QUIC · ✅RU
-hysteria2://d6e1207c-f41a-11ef-9495-f23c91cfbbc9@8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com:443?sni=8ba8a203-tpneo0-tzzpok-1sllg.hk3.hyhuawei.com&path=%2f&allow_insecure=1#🌐 ? · 12 Мбит/с · QUIC · ✅RU
-hysteria2://9d80dd14-ac44-11ee-a116-f23c9164ca5d@5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com:443?sni=5ad0fc98-tpneo0-twjnjx-1q9g2.hk3.hyhuawei.com&path=%2f#🇭🇰 Гонконг · Shuen Wan · 7 Мбит/с · QUIC · ✅RU
-vmess://eyJhZGQiOiAiZ2Vmb3JjZS1ydHguc2ltcHJvb25saW5lLmJpei50ciIsICJhaWQiOiAiMCIsICJhbHBuIjogImgyLGh0dHAvMS4xIiwgImZwIjogImNocm9tZSIsICJob3N0IjogInNjaG9sYXIuZ29vZ2xlLmNvbSIsICJpZCI6ICIzNjIyZmEzNC0yNDY4LTQzMzUtYmU2Ni01YmVmYzIwZGRlZTAiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAieGh0dHAiLCAicGF0aCI6ICIvP2VkPTI1NjAiLCAicGNzIjogIiIsICJwb3J0IjogIjI4NSIsICJwcyI6ICLwn4ep8J+HqjIzNjkwMiB8IOKaoe+4j1RlbGVncmFtID0gdC5tZS9TT1NrZXlORVQiLCAic2N5IjogImF1dG8iLCAic25pIjogImFzdXMtcm9nc3RyaXguc2ltcHJvb25saW5lLmJpei50ciIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJ2IjogIjIiLCAidmNuIjogIiJ9#🇩🇪 Германия · Нюрнберг · 0 Мбит/с · VMESS · ✅RU
+hysteria2://3fed19ea-1671-11f0-bd2e-f23c9164ca5d@a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com:443?sni=a63e96ac-tlsio0-twj07b-fm2v.hk3.hyhuawei.com#🌐 ? · 18 Мбит/с · QUIC · ✅RU
+hysteria2://96c798f6-4645-11ee-b8a1-f23c9164ca5d@3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com:443?insecure=1&sni=3eb19e9f-tmm5c0-u10a65-1os43.hk3.hyhuawei.com#🌐 ? · 15 Мбит/с · QUIC · ✅RU
+hysteria2://5a4c13ae-6673-11ee-a149-f23c9164ca5d@e81f77b9-tmm5c0-tpda83-1lkbs.hk3.hyhuawei.com:443?insecure=1&sni=e81f77b9-tmm5c0-tpda83-1lkbs.hk3.hyhuawei.com#🌐 ? · 13 Мбит/с · QUIC · ✅RU
+hysteria2://42ce3cef-2e83-48b7-808b-0e92d68e3279@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#🇩🇪 Германия · Франкфурт · 2 Мбит/с · QUIC · ✅RU
+vless://706f7c19-a6b4-4fd4-8666-6cc74b6a21f0@sw11.yndx-game.com:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=sw11.yndx-game.com&alpn=h2,http/1.1&fp=firefox&packetEncoding=xudp#🇸🇪 Швеция · Stockholm · 0 Мбит/с · TLS
 vmess://eyJ2IjoiMiIsInBzIjoiSEsg8J+HrfCfh7AgfCBAUmF5ZGlrYWx4IHwgRkVGQTRDIiwiYWRkIjoiMzguNTUuOTYuMjQ2IiwicG9ydCI6IjIwODIiLCJ0eXBlIjoibm9uZSIsImlkIjoiZThkMGYxYWQtMWI5Yy00ZDkyLWEzMzQtNDQ5ZGM0YzM4ZmY4IiwiYWlkIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii92bWVzcyIsImhvc3QiOiIiLCJ0bHMiOiIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==#🇭🇰 Гонконг · Tung Chung · 0 Мбит/с · VMESS
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpjdzZOMG9sUzZNWFJoNE5vdkJFU3VZMTJfc1NPVjVTRQ@206.1.103.78:80#🇹🇷 Турция · Стамбул · 0 Мбит/с · SS
-hysteria2://f5c0eda2-4b97-11ed-bd7c-f23c913c8d2b@206d5e78-tpneo0-ttyjoe-ieln.hk3.hyhuawei.com:443?sni=206d5e78-tpneo0-ttyjoe-ieln.hk3.hyhuawei.com&path=%2f&allow_insecure=1#🌐 ? · 11 Мбит/с · QUIC · ✅RU
+hysteria2://6857f1bc-f27b-11ea-87ad-f23c913c8d2b@d280a266-tmm5c0-tzxeoy-hns7.hk3.hyhuawei.com:443?insecure=1&sni=d280a266-tmm5c0-tzxeoy-hns7.hk3.hyhuawei.com#🌐 ? · 13 Мбит/с · QUIC · ✅RU
