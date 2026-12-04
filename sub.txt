@@ -1,11 +1,15 @@
-#profile-title: ⚡ VPN · 04.12 · до 13 Мбит/с
+#profile-title: ⚡ VPN · 04.12 · до 35 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 04.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#🇳🇱 Нидерланды · Амстердам · 5 Мбит/с · QUIC · ✅RU
-vmess://eyJhZGQiOiIxMDQuMjYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOiI4NDQzIiwicHMiOiLwn4yQIGh0dHBzOi8vdC5tZS9Db25maWdzRHVrZSBWTUVTUy1YWCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ#🇺🇸 США · St Louis · 0 Мбит/с · VMESS · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyNHpZRkVXbVBYTkhhdjFEZjBSVDktVU96bGJSTWQ4cg@87.107.40.12:9851#🇫🇮 Финляндия · Хельсинки · 0 Мбит/с · SS · ✅RU
-vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 13 Мбит/с · VMESS
-vmess://eyJhZGQiOiIxMDQuMTguMTkuMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0IjoiODQ0MyIsInBzIjoi8J-MkCBodHRwczovL3QubWUvQ29uZmlnc0R1a2UgVk1FU1MtWFgiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoid3MiLCJ2IjoiMiJ9#🇺🇸 США · St Louis · 0 Мбит/с · VMESS
-trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#🌐 ? · 0 Мбит/с · TROJAN
+vless://a92573b2-9d32-4e0a-9c60-98a7232b7694@37.139.42.179:443?path=%2Fe8ws&security=tls&sni=vivozim.vyvoz-musora.cc&type=ws&fp=edge#🇩🇪 Германия · Франкфурт · 35 Мбит/с · TLS · ✅RU
+vless://9cb270cb-c2c2-4a1b-bd89-6da68541f51f@104.194.145.26:35546?security=none&type=raw#🇺🇸 США · Sheridan · 27 Мбит/с · TLS · ✅RU
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@148.135.208.211:24464?security=reality&sni=golubka-kzn.ru&fp=firefox&pbk=_Dw5-iVhzv4hG9nVX530fvVuGUbYnZD1U9s17CJoqio&sid=a8a92bcc6870ff9d&type=xhttp&path=%2Falfa&mode=auto#🇫🇷 Франция · Paris · 19 Мбит/с · Reality · ✅RU
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oooo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oooo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oooo.000-3.kdns.fr#🌐 ? · 3 Мбит/с · TLS · ✅RU
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oo.000-3.kdns.fr#🇺🇸 США · Нью-Йорк · 2 Мбит/с · TLS · ✅RU
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?sni=sssss.55-p1.kdns.fr&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#🇺🇸 США · Secaucus · 2 Мбит/с · TLS · ✅RU
+hysteria2://09205d53-3468-4c90-ad19-43f261741104@outh.yandex-cloud.org:54183/?sni=outh.yandex-cloud.org#🇳🇱 Нидерланды · Амстердам · 1 Мбит/с · QUIC · ✅RU
+vless://4735a740-a86d-428d-aeee-95e2e14c238d@wallweb1.shipzo.tech:443?path=/vless&security=tls&encryption=none&insecure=0&host=wallweb1.shipzo.tech&fp=chrome&type=ws&allowInsecure=0&sni=wallweb1.shipzo.tech#🇮🇳 Индия · Pune · 1 Мбит/с · TLS · ✅RU
+vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 21 Мбит/с · VMESS
+vless://00000000-0000-0001-0000-000000000000@176.114.83.137:443?type=tcp&security=tls&sni=rxzklqfbjuwnrhxrmk.fcloudservices.site#🌐 ? · 10 Мбит/с · TLS
