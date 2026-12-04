@@ -1,13 +1,14 @@
-#profile-title: ⚡ VPN · 04.12 · до 41 Мбит/с
+#profile-title: ⚡ VPN · 04.12 · до 45 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 04.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vmess://eyJhZGQiOiAiOTQuMTgyLjE0NS4xMTQiLCAiYWlkIjogIjAiLCAiaG9zdCI6ICIiLCAiaWQiOiAiMzkyOWEyMGMtMmJkOS00ZmViLWE4YzEtZWMzZTBkNDg2ZDYwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicG9ydCI6ICI1MzkwIiwgInBzIjogIlx1ZDgzZFx1ZGQyNUpvaW4rVGVsZWdyYW06QEZhcmFoX1ZQTlx1ZDgzZFx1ZGZlMyIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJub25lIiwgInYiOiAiMiJ9#🇫🇮 Финляндия · Хельсинки · 4 Мбит/с · VMESS · ✅RU
-trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#🇵🇱 Польша · Варшава · 41 Мбит/с · TROJAN
-vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3REEzRDgiLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0=#🌐 ? · 21 Мбит/с · VMESS
-vmess://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImFpZCI6MCwiaG9zdCI6Imd1YW53YW5nLmF3c25vLmNvbSIsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwibmV0Ijoid3MiLCJwYXRoIjoiL2hscy9jY3R2NXBoZC5tM3U4IiwicG9ydCI6IjQ0MyIsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNUQ5MEYxIiwic2N5IjoiYXV0byIsInNlcnZpY2VOYW1lIjoiIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidiI6IjIifQ==#🌐 ? · 19 Мбит/с · VMESS
+trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#🇵🇱 Польша · Варшава · 45 Мбит/с · TROJAN · ✅RU
+hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#🇺🇸 США · Charlottesville · 20 Мбит/с · QUIC · ✅RU
+hy2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@119.236.249.180:443?sni=e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com#🌐 ? · 13 Мбит/с · QUIC · ✅RU
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.178.221:443?security=tls&sni=a.55-p1.kdns.fr&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&alpn=h2%2Chttp%2F1.1&allowInsecure=0#🇺🇸 США · Secaucus · 3 Мбит/с · TLS · ✅RU
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?sni=sssss.55-p1.kdns.fr&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#🇺🇸 США · Secaucus · 2 Мбит/с · TLS · ✅RU
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NGt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06WWRVY3hEMHNva28zUWRQSjVpL01RRHh5VUNZZm00K3A0VkErYlR5c2Iycz0=@206.1.102.18:34315#🌐 ? · 0 Мбит/с · SS · ✅RU
+vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 20 Мбит/с · VMESS
 hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#🇰🇷 Корея · Сеул · 10 Мбит/с · QUIC
-vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 5 Мбит/с · VMESS
-vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@104.21.1.150:2087?encryption=none&security=tls&sni=fu.baiproxy.us.ci&fp=chrome&type=ws&host=fu.baiproxy.us.ci&path=%2F%3Fed%3D2560#🇫🇮 Финляндия · Vantaa · 0 Мбит/с · TLS
-vless://55d9ec38-1b8a-454b-981a-6acfe8f56d8c@fu.baiproxy.us.ci:2087?&security=tls&fp=qq&type=ws&headerType=none&host=fu.baiproxy.us.ci&path=%2F%3Fed%3D2560#🇫🇮 Финляндия · Vantaa · 0 Мбит/с · TLS
+hysteria2://5db78e15-0491-4c6f-a51e-1428bd7fcfcd@37.153.71.79:4443?sni=ge-beer.fantoff.online&fp=firefox#🇩🇪 Германия · Berlin · 2 Мбит/с · QUIC
