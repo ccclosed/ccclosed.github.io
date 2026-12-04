@@ -1,14 +1,11 @@
-#profile-title: ⚡ VPN · 04.12 · до 45 Мбит/с
+#profile-title: ⚡ VPN · 04.12 · до 13 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 04.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#🇵🇱 Польша · Варшава · 45 Мбит/с · TROJAN · ✅RU
-hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#🇺🇸 США · Charlottesville · 20 Мбит/с · QUIC · ✅RU
-hy2://5f091cbe-fb34-11ea-9777-f23c9164ca5d@119.236.249.180:443?sni=e4f43c44-tpsyo0-u1vxv2-v3c2.hk3.hyhuawei.com#🌐 ? · 13 Мбит/с · QUIC · ✅RU
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.178.221:443?security=tls&sni=a.55-p1.kdns.fr&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&alpn=h2%2Chttp%2F1.1&allowInsecure=0#🇺🇸 США · Secaucus · 3 Мбит/с · TLS · ✅RU
-vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@sssss.55-p1.kdns.fr:443?sni=sssss.55-p1.kdns.fr&alpn=h2%2Chttp%2F1.1&type=grpc&serviceName=h7T8PrjRuTRhenY9KLDNo&fp=chrome&security=tls#🇺🇸 США · Secaucus · 2 Мбит/с · TLS · ✅RU
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NGt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06WWRVY3hEMHNva28zUWRQSjVpL01RRHh5VUNZZm00K3A0VkErYlR5c2Iycz0=@206.1.102.18:34315#🌐 ? · 0 Мбит/с · SS · ✅RU
-vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 20 Мбит/с · VMESS
-hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#🇰🇷 Корея · Сеул · 10 Мбит/с · QUIC
-hysteria2://5db78e15-0491-4c6f-a51e-1428bd7fcfcd@37.153.71.79:4443?sni=ge-beer.fantoff.online&fp=firefox#🇩🇪 Германия · Berlin · 2 Мбит/с · QUIC
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@timeweb-1hmq5ehr3ievlnabv8l2.concept7.ru:443?insecure=1&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281&security=tls&sni=hysteria-gjrao4f1.concept7.ru#🇳🇱 Нидерланды · Амстердам · 5 Мбит/с · QUIC · ✅RU
+vmess://eyJhZGQiOiIxMDQuMjYuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2MnJheTEuZG96YXBwLnh5eiIsImlkIjoiNjA0NDE1NDgtYjY4ZS00M2IyLTgxOTEtZTNiODg0YmU0YjNjIiwibmV0Ijoid3MiLCJwYXRoIjoiL2xNbnNaVU40LyIsInBvcnQiOiI4NDQzIiwicHMiOiLwn4yQIGh0dHBzOi8vdC5tZS9Db25maWdzRHVrZSBWTUVTUy1YWCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ2MnJheTEuZG96YXBwLnh5eiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ#🇺🇸 США · St Louis · 0 Мбит/с · VMESS · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToyNHpZRkVXbVBYTkhhdjFEZjBSVDktVU96bGJSTWQ4cg@87.107.40.12:9851#🇫🇮 Финляндия · Хельсинки · 0 Мбит/с · SS · ✅RU
+vmess://eyJhZGQiOiIxNzIuNjQuMTQ1LjkzIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA0MDgxMDYiLCJzY3kiOiJhdXRvIiwic2VydmljZU5hbWUiOiIiLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ2IjoiMiJ9#🌐 ? · 13 Мбит/с · VMESS
+vmess://eyJhZGQiOiIxMDQuMTguMTkuMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoidjJyYXkxLmRvemFwcC54eXoiLCJpZCI6IjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsIm5ldCI6IndzIiwicGF0aCI6Ii9sTW5zWlVONC8iLCJwb3J0IjoiODQ0MyIsInBzIjoi8J-MkCBodHRwczovL3QubWUvQ29uZmlnc0R1a2UgVk1FU1MtWFgiLCJzY3kiOiJhdXRvIiwic25pIjoidjJyYXkxLmRvemFwcC54eXoiLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoid3MiLCJ2IjoiMiJ9#🇺🇸 США · St Louis · 0 Мбит/с · VMESS
+trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#🌐 ? · 0 Мбит/с · TROJAN
