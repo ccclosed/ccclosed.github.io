@@ -1,16 +1,23 @@
-#profile-title: ⚡ VPN · 05.12 · до 31 Мбит/с
+#profile-title: ⚡ VPN · 05.12 · до 35 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 05.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-hysteria2://e1f70bc4-0af5-44e8-ab5f-df8f4c408821@135.126.12.58:443?sni=nd.stopurban.ru#🇳🇱 Нидерланды · Амстердам · 20 Мбит/с · QUIC · ✅RU
+vmess://eyJhZGQiOiI5MS45OS43Mi4yMDUiLCJhaWQiOiIwIiwiYWxwbiI6ImgyLGh0dHAvMS4xIiwiZnAiOiJjaHJvbWUiLCJob3N0Ijoic2Nob2xhci5nb29nbGUuY29tIiwiaWQiOiIzNjIyZmEzNC0yNDY4LTQzMzUtYmU2Ni01YmVmYzIwZGRlZTAiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ4aHR0cCIsInBhdGgiOiIvP2VkPTI1NjAiLCJwY3MiOiIiLCJwb3J0IjoiMjg1IiwicHMiOiIwMjg5IHwg8J+HqfCfh6ogR2VybWFueSB8IFs0NTdtczAuMG1icHNdIHwg8J+PtCBCbGFjayB8IFRHOiBARmxhcmVGZWVkdGciLCJzY3kiOiJhdXRvIiwic25pIjoiYXN1cy1yb2dzdHJpeC5zaW1wcm9vbmxpbmUuYml6LnRyIiwidGxzIjoidGxzIiwidHlwZSI6ImF1dG8iLCJ2IjoiMiIsInZjbiI6IiJ9#🇩🇪 Германия · Нюрнберг · 9 Мбит/с · VMESS · ✅RU
 hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#🇰🇷 Корея · Сеул · 9 Мбит/с · QUIC · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozZjBXYURkR3JIMDhXYUFqWVVTSHNu@103.115.17.193:443#🌐 ? · 6 Мбит/с · SS · ✅RU
-hy2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#🇯🇵 Япония · Tokyo · 5 Мбит/с · QUIC · ✅RU
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@177.3.221.167:443?sni=de-reserv.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#🇩🇪 Германия · Франкфурт · 4 Мбит/с · QUIC · ✅RU
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#🇸🇬 Сингапур · Сингапур · 3 Мбит/с · QUIC · ✅RU
-vless://3a503713-f9e8-4046-a95b-37866ef14f11@188.130.231.27:8503?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=rakoja.karzino-connected.com#🌐 ? · 1 Мбит/с · TLS · ✅RU
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#🇫🇮 Финляндия · Хельсинки · 1 Мбит/с · QUIC · ✅RU
-vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oo.000-3.kdns.fr#🇺🇸 США · Нью-Йорк · 0 Мбит/с · TLS · ✅RU
-vless://00000000-0000-0001-0000-000000000000@213.171.27.66:443?security=tls&sni=drepryrieyhtotvkgf.fcloudservices.site&alpn=h2%2Chttp%2F1.1&fp=firefox#🌐 ? · 31 Мбит/с · TLS
-vmess://eyJhZGQiOiIxMDQuMTguMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsIm5ldCI6IndzIiwicGF0aCI6Ii93cz9lZD0yMDQ4IiwicG9ydCI6ODAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNTg1QzdDIiwic2N5IjoiYXV0byIsInNuaSI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1ODVDN0MifQ==#🇺🇸 США · Чикаго · 0 Мбит/с · VMESS
+hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com:443?insecure=1&sni=e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com#🇭🇰 Гонконг · Shuen Wan · 4 Мбит/с · QUIC · ✅RU
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se.alderfield.apruxdomain.xyz:443/#🇸🇪 Швеция · Stockholm · 3 Мбит/с · QUIC · ✅RU
+hysteria2://a305ac08-d136-11ee-b6db-f23c91cfbbc9@5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com:443?sni=5e293df6-tmm5c0-tujecz-1qkeg.hk3.hyhuawei.com#🇭🇰 Гонконг · Shuen Wan · 3 Мбит/с · QUIC · ✅RU
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.26.101.147:443?headerType=none&encryption=none&sni=se.alderfield.apruxdomain.xyz#🇸🇪 Швеция · Stockholm · 2 Мбит/с · QUIC · ✅RU
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz&fp=firefox#🇫🇮 Финляндия · Хельсинки · 1 Мбит/с · QUIC · ✅RU
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@2.27.23.242:443?sni=se-reserv.alderfield.apruxdomain.xyz#🇸🇪 Швеция · Stockholm · 1 Мбит/с · QUIC · ✅RU
+hysteria2://e3fdbd22-8c17-11ee-ace4-f23c913c8d2b@63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com:443?sni=63374f23-tpneo0-tphxte-1h5u7.hk3.hyhuawei.com&path=%2F&allow_insecure=1#🇭🇰 Гонконг · Shuen Wan · 1 Мбит/с · QUIC · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpoNER2WTVBSnFvcG56b3A0ZFN1eWFlZ3lHcU9LTmtOeg@213.176.16.147:1080#🌐 ? · 0 Мбит/с · SS · ✅RU
+trojan://PgPtCW71WCAvW3HHRUhe6e0bUHm8mw7M@fio.federal-usa.com:7443?type=tcp&security=tls&sni=fio.federal-usa.com&fp=randomized#🇵🇱 Польша · Варшава · 35 Мбит/с · TROJAN
+hysteria2://AJ02ZEa6nTedX4HpVsdk@176.122.142.220:8444?insecure=1&sni=www.lovelive-anime.jp#🇺🇸 США · Лос-Анджелес · 15 Мбит/с · QUIC
+vmess://eyJ2IjoiMiIsInBzIjoiMDg5NyB8IOKYge+4jyBDbG91ZGZsYXJlIHwgWzEzNDdtczAuMG1icHNdIHwg8J+PtCBCbGFjayB8IFRHOiBARmxhcmVGZWVkdGciLCJhZGQiOiIxODguMTE0Ljk4LjAiLCJwb3J0Ijo0NDMsImlkIjoiNmE4OWEyMTUtMjJiZi00YmQ3LTk2NDItYjk1YjJlMDk1ODNhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiItLS0iLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwicGF0aCI6Ii9obHMvY2N0djVwaGQubTN1OD9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInRscyI6InRscyIsInNuaSI6Imd1YW53YW5nLmF3c25vLmNvbSIsImFscG4iOiIiLCJmcCI6InVuc2FmZSIsInNlY3VyaXR5IjoidGxzIiwiaGVhZGVyVHlwZSI6Ii0tLSIsImNzIjoiVExTX0FFU18xMjhfR0NNX1NIQTI1NjpUTFNfQUVTXzI1Nl9HQ01fU0hBMzg0OlRMU19DSEFDSEEyMF9QT0xZMTMwNV9TSEEyNTY6RUNESEUtRUNEU0EtQUVTMTI4LUdDTS1TSEEyNTY6RUNESEUtUlNBLUFFUzEyOC1HQ00tU0hBMjU2IiwiZm0iOiJ7XCJ0Y3BcIjpbe1widHlwZVwiOlwiZnJhZ21lbnRcIixcInNldHRpbmdzXCI6e1wicGFja2V0c1wiOlwidGxzaGVsbG9cIixcImxlbmd0aFwiOlwiMTAtMjBcIixcImRlbGF5XCI6XCIxMC0yMFwifX0se1widHlwZVwiOlwiZnJhZ21lbnRcIixcInNldHRpbmdzXCI6e1wicGFja2V0c1wiOlwiMS0xXCIsXCJsZW5ndGhcIjpcIjEtM1wiLFwiZGVsYXlcIjpcIjVcIn19XX0ifQ#🌐 ? · 11 Мбит/с · VMESS
+vmess://eyJhZGQiOiIxMDQuMjcuMC4xIiwiYWlkIjowLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiIwOTg1IHwg4piB77iPIENsb3VkZmxhcmUgfCBbMjA2MW1zMC4wbWJwc10gfCDwn4+0IEJsYWNrIHwgVEc6IEBGbGFyZUZlZWR0ZyIsInNuaSI6Imd1YW53YW5nLmF3c25vLmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🌐 ? · 4 Мбит/с · VMESS
+vless://018a0a24-2004-4a65-9a84-45b90773ba2a@188.114.99.137:80?host=sg2.encryzon.com&security=none&type=ws#🇸🇬 Сингапур · Сингапур · 4 Мбит/с · TLS
+hysteria2://8bc569d4-ecad-4e0a-adda-4aabf731e1b0@138.124.241.81:443?sni=media.embrofree.org#🇫🇮 Финляндия · Хельсинки · 2 Мбит/с · QUIC
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest&fp=firefox#🇪🇪 Эстония · Таллин · 1 Мбит/с · QUIC
+vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?type=ws&path=%252F%25252Fworryfree&host=sg-vless-ws.bypass.id#🇸🇬 Сингапур · Сингапур · 0 Мбит/с · TLS
