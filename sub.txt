@@ -1,22 +1,16 @@
-#profile-title: ⚡ VPN · 05.12 · до 43 Мбит/с
+#profile-title: ⚡ VPN · 05.12 · до 31 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 05.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://36c7a91d-d589-4c26-ac59-a4999d700eb2@193.178.158.138:9443?flow=xtls-rprx-vision&security=reality&sni=s3.yandexcloud.net&fp=firefox&pbk=t7TvIAb2y4iMTVGCL_wCz0ox9cb3oVDJfC65MSzLimM&sid=19e7375c#🇫🇮 Финляндия · Хельсинки · 21 Мбит/с · Reality · ✅RU
-vless://dce8f7b4-7f77-47b2-a8b7-30530a78f8ea@ir5.aghasalar.ir:443?host=ir5.aghasalar.ir&path=%2Firnew4&security=tls&sni=ir5.aghasalar.ir&type=ws#🇩🇪 Германия · Франкфурт · 21 Мбит/с · TLS · ✅RU
-hysteria2://Hy2%4066.154.102.29%23Secure@66.154.102.29:8444?sni=www.microsoft.com&amp;up=50&amp;down=200&amp;insecure=1#🇨🇦 Канада · Vancouver · 18 Мбит/с · QUIC · ✅RU
-vless://eb4b98c0-95af-40d3-9e00-371c419bdcba@13.143.239.64:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=rRl6Um92IHe06XWzyvcsRGvPNBO-UeU3dOC7UI1kXmM&sid=7e70a8579c560c14&sni=d780cfdf.nl19.hopnode.icu#🇳🇱 Нидерланды · Амстердам · 16 Мбит/с · Reality · ✅RU
-vless://dc8e9e55-d033-4026-aff3-954133cf4fa2@188.225.33.139:8888?security=reality&sni=static.anmbl.com&fp=firefox&pbk=agZZLk3GNH8CME1dobmtO1UwIrXYL-WrEuLREy_EqnA&sid=aefe467c7b22f190&encryption=none&type=tcp#🇩🇪 Германия · Франкфурт · 11 Мбит/с · Reality · ✅RU
-hy2://h_JYIv3UPQtWnndOyzshsUNJ@134.122.137.141:443?sni=cn2.jp.fastline0927.com#🇯🇵 Япония · Tokyo · 8 Мбит/с · QUIC · ✅RU
-vless://e5827b6d-aa77-4ab8-a670-24193cfd1ec5@45.131.65.153:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=AiLOqdc8MtLlRdtyjM9wNd1CIStXleOlP6-NCOSKlTg&sni=auto-2.storagedirectguide.com#🇩🇪 Германия · Франкфурт · 5 Мбит/с · Reality · ✅RU
-vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oooo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oooo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oooo.000-3.kdns.fr#🇺🇸 США · Нью-Йорк · 1 Мбит/с · TLS · ✅RU
-vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oo.000-3.kdns.fr#🇺🇸 США · Нью-Йорк · 1 Мбит/с · TLS · ✅RU
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@ddddd.044444444.xyz:443?encryption=none&security=tls&sni=ddddd.044444444.xyz&alpn=h3&type=xhttp&host=ddddd.044444444.xyz&path=%2FBDKFvykLiPDbBzKme3BbUWOxeu2O&mode=auto#🇺🇸 США · Secaucus · 1 Мбит/с · TLS · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozZjBXYURkR3JIMDhXYUFqWVVTSHNu@103.115.17.193:443#🌐 ? · 0 Мбит/с · SS · ✅RU
-vless://432f1f11-002f-4eb2-ba07-0ae313e4a2fd@185.250.72.155:443?security=tls&type=xhttp&mode=stream-one&sni=englnd-orng-bye-god-xn--fhq0la447aac5504dea701axr1g.maniyadg7shard.ir&fp=firefox&encryption=none#🇬🇧 Великобритания · Canary Wharf · 43 Мбит/с · TLS
-vless://caae1933-40df-4835-914b-28548e98e320@85.155.243.124:2053?type=xhttp&security=reality&fp=firefox&pbk=s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE&sid=6e73f574962fd13b&sni=cdn-ams1.xecox.com&path=/cdn-edge&host=cdn-eu2.xecox.com&mode=auto#🌐 ? · 26 Мбит/с · Reality
-vless://8a5e1cbf-3ff5-4f5a-bdcc-0481dea24a8d@81.163.23.123:8463?flow=xtls-rprx-vision&security=reality&sni=f2o6jw.lindenwork.com&fp=firefox&pbk=7GpKlTm_s0v0ekg80qVuB4w366CYKZgmoQT33vn72Vw&sid=f26ca9ca&encryption=none&type=tcp#🇳🇱 Нидерланды · Амстердам · 11 Мбит/с · Reality
-vless://caae1933-40df-4835-914b-28548e98e320@5.255.100.156:2053?type=xhttp&security=reality&fp=firefox&pbk=s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE&sid=6e73f574962fd13b&sni=cdn-ams1.xecox.com&path=%2Fcdn-edge&mode=auto&encryption=none#🌐 ? · 10 Мбит/с · Reality
-vless://bce0bca0-e75a-466c-b660-911a0f656586@ef5256t.fi23.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=3BgFEQl-czjXj0uLNlLtNljoA1-X82fBL6wDozBsDi4&sid=0388c3e2dc1d1caf&sni=ef5256t.fi23.hopnode.icu#🇫🇮 Финляндия · Хельсинки · 7 Мбит/с · Reality
-vless://caae1933-40df-4835-914b-28548e98e320@185.42.24.140:2053?type=xhttp&security=reality&fp=firefox&pbk=s_-S_I1J2Y8qE6pq5_JjumaaajmO59f5AnMUj5EyunE&sid=6e73f574962fd13b&sni=cdn-ams1.xecox.com&path=%2Fcdn-edge&mode=auto#🇳🇱 Нидерланды · Dronten · 0 Мбит/с · Reality
+hysteria2://e1f70bc4-0af5-44e8-ab5f-df8f4c408821@135.126.12.58:443?sni=nd.stopurban.ru#🇳🇱 Нидерланды · Амстердам · 20 Мбит/с · QUIC · ✅RU
+hysteria2://C0DD7bgChaltqnh%2FT2az6ijM@193.122.106.29:20000?headerType=none&encryption=none&sni=hy2-kr.whuiy.xyz&obfs=salamander&obfs-password=C0DD7bgChaltqnh%2FT2az6ijM#🇰🇷 Корея · Сеул · 9 Мбит/с · QUIC · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTozZjBXYURkR3JIMDhXYUFqWVVTSHNu@103.115.17.193:443#🌐 ? · 6 Мбит/с · SS · ✅RU
+hy2://h_JYIv3UPQtWnndOyzshsUNJ@cn2.jp.fastline0927.com:443?sni=cn2.jp.fastline0927.com#🇯🇵 Япония · Tokyo · 5 Мбит/с · QUIC · ✅RU
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@177.3.221.167:443?sni=de-reserv.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#🇩🇪 Германия · Франкфурт · 4 Мбит/с · QUIC · ✅RU
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&alpn=h3#🇸🇬 Сингапур · Сингапур · 3 Мбит/с · QUIC · ✅RU
+vless://3a503713-f9e8-4046-a95b-37866ef14f11@188.130.231.27:8503?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=rakoja.karzino-connected.com#🌐 ? · 1 Мбит/с · TLS · ✅RU
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@48.102.142.245:443?sni=fi-reserv.alderfield.apruxdomain.xyz&fp=firefox&alpn=h3#🇫🇮 Финляндия · Хельсинки · 1 Мбит/с · QUIC · ✅RU
+vless://33275620-4a54-4c21-b7e2-4297f07ee92d@oo.000-3.kdns.fr:443?type=grpc&security=tls&fp=chrome&sni=oo.000-3.kdns.fr&serviceName=WOFNSzCcoVH9g5t0EwoIXDVs&authority=oo.000-3.kdns.fr#🇺🇸 США · Нью-Йорк · 0 Мбит/с · TLS · ✅RU
+vless://00000000-0000-0001-0000-000000000000@213.171.27.66:443?security=tls&sni=drepryrieyhtotvkgf.fcloudservices.site&alpn=h2%2Chttp%2F1.1&fp=firefox#🌐 ? · 31 Мбит/с · TLS
+vmess://eyJhZGQiOiIxMDQuMTguMC4xIiwiYWlkIjoiMCIsImFscG4iOiJodHRwLzEuMSIsImZwIjoiY2hyb21lIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsIm5ldCI6IndzIiwicGF0aCI6Ii93cz9lZD0yMDQ4IiwicG9ydCI6ODAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgNTg1QzdDIiwic2N5IjoiYXV0byIsInNuaSI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA1ODVDN0MifQ==#🇺🇸 США · Чикаго · 0 Мбит/с · VMESS
