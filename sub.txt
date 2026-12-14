@@ -1,24 +1,10 @@
-#profile-title: ⚡ VPN · 14.12 · до 52 Мбит/с
+#profile-title: ⚡ VPN · 14.12 · до 16 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 14.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-hy2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@sing-vlh.w-mebel.pro:443?sni=hy-direct-sg.w-mebel.pro#🇸🇬 Сингапур · Сингапур · 8 Мбит/с · QUIC · ✅RU
-vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@u8.iran.kz.ci:443?encryption=none&security=tls&sni=u8.iran.kz.ci&alpn=h3&type=xhttp&host=u8.iran.kz.ci&path=%2FkF81GTyEIKl5kCFh9lbczbn&mode=auto#🇺🇸 США · Buffalo · 4 Мбит/с · TLS · ✅RU
-vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@k6.huangshang.hidns.co:443?encryption=none&security=tls&sni=k6.huangshang.hidns.co&alpn=h3&type=xhttp&host=k6.huangshang.hidns.co&path=%2FkF81GTyEIKl5kCFh9lbczbn&mode=auto#🇺🇸 США · Buffalo · 4 Мбит/с · TLS · ✅RU
-vless://09329dae-f091-475a-aef0-5b94da28d2ed@87.242.127.51:12496?flow=xtls-rprx-vision&security=reality&sni=pl29.static-s3.org&fp=firefox&pbk=M4bIEFeV4wQZCKR19dbmDgDEoYQD0uXHKj9nfP4V7RQ&sid=8e9a2ce5d3aafcbd#🇵🇱 Польша · Gdansk · 3 Мбит/с · Reality · ✅RU
-vless://ca1c6afd-ec5c-4784-a1c8-9730b9b8d745@u3.iran.kz.ci:443?encryption=none&security=tls&sni=u3.iran.kz.ci&alpn=h3&type=xhttp&host=u3.iran.kz.ci&path=%2FkF81GTyEIKl5kCFh9lbczbn&mode=auto#🇺🇸 США · Buffalo · 2 Мбит/с · TLS · ✅RU
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@notes128.gazette.help:443?encryption=none&type=ws&security=tls&sni=notes128.gazette.help&alpn=http%2F1.1&path=%2Fapi%2Fnotes%2Fv128-fi&host=notes128.gazette.help&fp=firefox#🇫🇮 Финляндия · Хельсинки · 1 Мбит/с · TLS · ✅RU
-vless://ffa07fbb-a027-40ce-a857-a73a1c2ead8b@37.139.40.128:443?alpn=http%2F1.1&fp=edge&host=notes128.gazette.help&path=%2Fapi%2Fnotes%2Fv128-fi&security=tls&sni=notes128.gazette.help&type=ws#🇫🇮 Финляндия · Хельсинки · 0 Мбит/с · TLS · ✅RU
-vless://96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50@api.ferrin.uk:443?mode=auto&security=tls&alpn=h2&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=96c7d0b7.ferrin.uk#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS · ✅RU
-vless://05fc7e85-546c-4439-9be7-8f3870949373@200.165.226.254:25565?flow=xtls-rprx-vision&fp=firefox&pbk=qB_eMu3ZO_wGITnyIqJ7Kt39-h9oHFnHlQQEqA-r3VA&security=reality&sid=43dcff53849b81e6&sni=kookas.fi&type=tcp#🇵🇱 Польша · Варшава · 52 Мбит/с · Reality
-vless://1be81e37-1c56-443f-a4b1-74fa9e9eea6c@y1.00000063.kdns.fr:443?encryption=none&security=tls&sni=y1.00000063.kdns.fr&alpn=h3&type=xhttp&host=y1.00000063.kdns.fr&path=%2Fehf7e9IoiN0MaEwU2IJ0Tclq17&mode=auto#🇨🇦 Канада · Sarnia · 3 Мбит/с · TLS
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@170.114.45.239:2095?security=none&sni=render.com&type=httpupgrade&host=xn--alspeedtest.net.onlinewebsite24.ir&path=%2F#🇳🇱 Нидерланды · Амстердам · 3 Мбит/с · TLS
-hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=bing.com%25252cjp#🇯🇵 Япония · Osaka · 1 Мбит/с · QUIC
-vless://d482e657-ef11-45d1-8fc9-1533a26ae35a@156.226.168.118:56045?security=none&type=tcp#🇭🇰 Гонконг · Гонконг · 1 Мбит/с · TLS
-vless://ec7b8366-7003-4363-802a-9a08494ffc40@pp.044444444.xyz:443?encryption=none&security=tls&sni=pp.044444444.xyz&alpn=h3&type=xhttp&host=pp.044444444.xyz&path=%2FpuYU12DyuzVYKBoomq&mode=auto#🌐 ? · 1 Мбит/с · TLS
-vless://bbba29ce-0bc2-4334-8e08-7572fd93d6be@bezlag.online:443?type=ws&security=tls&sni=bezlag.online&fp=firefox&alpn=http%2F1.1&path=%2Fcart%2Fsync%2FR7NHozmQ8Rhi%3Fc%3Dc31-id#🇮🇩 Индонезия · Jakarta · 0 Мбит/с · TLS
-vless://c69f0b6f-6d22-4962-acc2-a3e092a9f88d@179.253.95.62:24443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.onecloudstream.com&pbk=mdU4ieHxAbVj_4zHCvd6GmhC6hVC013GimCkODkY2DU&sid=630ef6ed156efe69&fp=firefox#🌐 ? · 0 Мбит/с · Reality
-trojan://UX82473651@loving-elf.otter826.click:443?security=tls&sni=loving-elf.otter826.click&fp=&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
-vless://1ba60353-ccef-4a0d-be6f-af730112cd3a@static1.berluno.ir:1155?security=reality&encryption=none&pbk=Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE&host=www.yahoo.com&headerType=none&fp=edge&spx=/example&type=tcp&sni=tgju.org&sid=6ab3373ea7da156f#🇩🇪 Германия · Фалькенштайн · 0 Мбит/с · Reality
-vless://ed809ef1-338d-4355-b9e8-2de0e522202f@104.16.118.43:2095?path=%2F&security=none&encryption=none&host=xn--alspeedtest.net.onlinewebsite24.ir&type=httpupgrade&sni=render.com#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS
+hysteria2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@84.32.129.253:443?sni=hy-us-102-154.w-mebel.pro#🇺🇸 США · Чикаго · 16 Мбит/с · QUIC · ✅RU
+hysteria2://f5d3b0f1-3b46-4d59-ba42-21de9c4b5171@84.32.23.109:443?sni=hy-direct-sg.w-mebel.pro#🇸🇬 Сингапур · Сингапур · 2 Мбит/с · QUIC · ✅RU
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206MS9YSjRGdUtwNWNtUHJQK0xEdkdVUT09OmVUWDBHbTR1cmdma3lyQVRMZHVVSGc9PQ@68.164.50.198:44326?#🌐 ? · 0 Мбит/с · SS · ✅RU
+vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiJjaHJvbWUiLCJob3N0IjoiZ3VhbndhbmcuYXdzbm8uY29tIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3REEzRDgiLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIn0=#🌐 ? · 16 Мбит/с · VMESS
+trojan://LSS6HLnp7IeEEJUcox@nl-1.tr202607.com:443?type=tcp&amp;security=tls&amp;headerType=none&amp;allowInsecure=1#🌐 ? · 0 Мбит/с · TROJAN
