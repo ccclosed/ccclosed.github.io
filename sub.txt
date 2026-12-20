@@ -1,13 +1,37 @@
-#profile-title: ⚡ VPN · 20.12 · до 24 Мбит/с
+#profile-title: ⚡ VPN · 20.12 · до 48 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 20.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTphZWQ2ZTY4Ny01OGE5LTQ4MzYtYmE2Mi03ZDgxODRjOTRkZjQ=@kr03.network-cdn-gw-yd.net:36220#🇰🇷 Корея · Сеул · 24 Мбит/с · SS · ✅RU
-hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?insecure=1&sni=vpn-sg-001.fastervpn.world#🇸🇬 Сингапур · Сингапур · 10 Мбит/с · QUIC · ✅RU
-hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.214.165:443?sni=hy-lt-443.w-mebel.pro&fp=firefox&alpn=h3#🇱🇹 Литва · Šiauliai · 1 Мбит/с · QUIC · ✅RU
-trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=static.24ip.me&type=tcp&fp=firefox#🌐 ? · 0 Мбит/с · TROJAN
-trojan://AG4yPUSazj57DBFnKG@de-2.tr202604.com:443?security=tls&insecure=1&headerType=none&type=tcp&allowInsecure=1#🌐 ? · 0 Мбит/с · TROJAN
+vless://0ed069b5-9b1e-bb29-757e-3dc1730179ce@inch.crossnet.ir:443?path=%2Flogin&security=tls&alpn=h3%2Ch2&encryption=none&insecure=0&host=djweh9i8ltdsj.cloudfront.net&fp=chrome&type=ws&allowInsecure=0&sni=djweh9i8ltdsj.cloudfront.net#🇩🇪 Германия · Bad Soden am Taunus · 48 Мбит/с · TLS · ✅RU
+vless://9e329339-2977-4de0-a8ae-de205b008eb1@157.22.191.189:443?flow=xtls-rprx-vision&security=reality&sni=furious.quietfield.tv&fp=firefox&pbk=FIdlnSZJaD127JUFoLncD3775SYvRYoLgjLQcPjBGwg&encryption=none&type=tcp#🇩🇪 Германия · Франкфурт · 37 Мбит/с · Reality · ✅RU
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@docs.cloudflare.com:2095?encryption=none&type=ws&path=/&host=openapi.megaspeec.dpdns.org#🇺🇸 США · Boydton · 33 Мбит/с · TLS · ✅RU
+vless://86c50e3a-5b87-49dd-bd20-03c7f2735e40@blog.cloudflare.com:2095?type=ws&security=none&host=openapi.hyperspeed.dpdns.org&path=%2F#🇺🇸 США · Boydton · 31 Мбит/с · TLS · ✅RU
+vless://458136be-755f-4671-a1e7-be39a69c4120@109.70.74.153:8012?encryption=none&amp;security=none&amp;type=tcp#🇩🇪 Германия · Франкфурт · 28 Мбит/с · TLS · ✅RU
+hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?sni=vpn-us-004.fastervpn.world&path=/&allow_insecure=1#🇺🇸 США · Колумбус · 15 Мбит/с · QUIC · ✅RU
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?insecure=1&sni=vpn-sg-001.fastervpn.world#🇸🇬 Сингапур · Сингапур · 12 Мбит/с · QUIC · ✅RU
+vless://e7d39bf9-f54a-4105-a5c1-739d67b63362@45.141.202.245:443?flow=xtls-rprx-vision&security=reality&sni=ap.appstop.link&fp=firefox&pbk=Xu2v9eYh-0BNBfI-BlcamRxbQEmu6jvFvX3uDfBVgkA&sid=c9781a9df572e036#🇳🇱 Нидерланды · Амстердам · 6 Мбит/с · Reality · ✅RU
+vless://a9bbe289-7a9d-48ad-958c-9f66f70d629c@185.223.57.155:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Mc4_vLcI7iVeW9w64qZpcbuF0Deq8fl1paj-UwSgS1U&sid=39437118b75c6fdd&sni=5889fet.es18.fenwould.pics#🇪🇸 Испания · Madrid · 6 Мбит/с · Reality · ✅RU
+vless://2fd63417-41cd-49a4-837f-19b897ac218f@1907f0t.pl14.hopnode.icu:443?type=tcp&security=reality&fp=firefox&pbk=N4reaIrvthnhHKlvFBOOzwmGl9nUVG-TKbaINVlKWXc&sid=a617e095283c19d1&sni=1907f0t.pl14.hopnode.icu#🇵🇱 Польша · Варшава · 2 Мбит/с · Reality · ✅RU
+vless://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.117:443?flow=xtls-rprx-vision&security=reality&sni=erast-gold.ru&fp=firefox&pbk=mau_6oQC2h4dLiZ1MOmtyusV4bZJqCEDGotNsyY7clE&sid=737ab25e7b629964#🇸🇬 Сингапур · Сингапур · 1 Мбит/с · Reality · ✅RU
+vless://730eb8ee-703a-4796-9794-fab68c82381e@189.73.45.217:2083?type=grpc&serviceName=service-a109ab3baa4b#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS · ✅RU
+vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS · ✅RU
+vless://7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30@5.78.29.7:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=f75264.qevdul.ir#🇸🇪 Швеция · Stockholm · 0 Мбит/с · TLS · ✅RU
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@ad9b92x.pl4.fernpath.top:443?type=xhttp&security=reality&fp=firefox&pbk=U4KImCJ38rfcb5KnL4dTGstVuAtXcfek2SoMUn6mmyU&sid=dfc038354e83b80e&sni=ad9b92x.pl4.fernpath.top&path=%2Fae6ebfd243fc&mode=auto&encryption=none#🇵🇱 Польша · Варшава · 0 Мбит/с · Reality · ✅RU
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.fernpath.top:443?type=tcp&security=reality&fp=firefox&pbk=oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo&sid=1fd40b10222db7e5&sni=3642abt.pl4.fernpath.top&encryption=none#🇵🇱 Польша · Варшава · 0 Мбит/с · Reality · ✅RU
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@78.232.2.237:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=y0ag4t.qevdul.ir&fp=firefox#🇦🇱 AL · Tirana · 0 Мбит/с · TLS · ✅RU
+vless://7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30@5.75.219.30:443?security=tls&flow=xtls-rprx-vision&fp=firefox&sni=rcnlhy.qevdul.ir#🇹🇷 Турция · Стамбул · 0 Мбит/с · TLS · ✅RU
+vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@95.217.25.158:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&security=tls&sni=y0ag4t.qevdul.ir&alpn=h2%2Chttp%2F1.1&fp=firefox#🇦🇱 AL · Tirana · 0 Мбит/с · TLS · ✅RU
+vless://080df59d-ad6f-4379-b7c5-426ae88621a4@79.182.72.124:443?type=grpc&security=reality&fp=firefox&pbk=wM0eaAJt1gXzp7YlvSaL0yOXQbebmy7W2GDhoa5ddmw&sid=6a3e909e1c1c208f&sni=0306dfg.fi10.garnetvale.icu&serviceName=42190ccd377f#🇫🇮 Финляндия · Хельсинки · 0 Мбит/с · Reality · ✅RU
+vless://080df59d-ad6f-4379-b7c5-426ae88621a4@de874at.fi10.garnetvale.icu:443?type=tcp&security=reality&fp=firefox&pbk=SrIFOiD89r2A54X1fu9gbA9aJOJ8Wtts9y9J-jdHJGA&sid=9951a8d90dff94b0&sni=de874at.fi10.garnetvale.icu#🇫🇮 Финляндия · Хельсинки · 0 Мбит/с · Reality · ✅RU
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206MS9YSjRGdUtwNWNtUHJQK0xEdkdVUT09OmVUWDBHbTR1cmdma3lyQVRMZHVVSGc9PQ==@68.164.50.198:44326?#🌐 ? · 0 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#🌐 ? · 0 Мбит/с · SS · ✅RU
+trojan://ba2fc863-a792-4163-b2e6-d8b529fec1e7@zephyr-tw2.bpca2026.top:443?sni=zephyr-tw2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#🇹🇼 Тайвань · Chang-hua · 6 Мбит/с · TROJAN
 vmess://eyJhZGQiOiIxMDQuMjEuNy4xMzMiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6InZtZXNzLmxidzY2Ni5kcGRucy5vcmciLCJpZCI6IjBjZjZkOTcwLTNmMWQtNGFhZS1hOTg5LTkyYThmNzZhZTNkYiIsImluc2VjdXJlIjoiMCIsIm5hbWUiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3Qzk3QTEiLCJuZXQiOiJ3cyIsInBhdGgiOiIvd3MiLCJwY3MiOiIiLCJwb3J0Ijo4MCwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCA3Qzk3QTEiLCJzY3kiOiJhdXRvIiwic25pIjoidm1lc3MubGJ3NjY2LmRwZG5zLm9yZyIsInRscyI6Im5vbmUiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==#🌐 ? · 0 Мбит/с · VMESS
-vmess://eyJhZGQiOiIxMDQuMjEuMC4xIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ2bWVzcy5sYnc2NjYuZHBkbnMub3JnIiwiaWQiOiIwY2Y2ZDk3MC0zZjFkLTRhYWUtYTk4OS05MmE4Zjc2YWUzZGIiLCJuYW1lIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRjdFQUVEIiwibmV0Ijoid3MiLCJwYXRoIjoiL3dzIiwicG9ydCI6ODAsInBzIjoiVVMg8J+HuvCfh7ggfCBAUmF5ZGlrYWx4IHwgRjdFQUVEIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇺🇸 США · Чикаго · 0 Мбит/с · VMESS
-ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.8.0:5555#🇯🇵 Япония · Tokyo · 0 Мбит/с · SS
+trojan://426c7116-e852-419a-96da-2a431e965134@zhilegelian2.bpca2026.top:443?sni=zhilegelian2.bpca2026.top&allowInsecure=1&type=ws&path=%2Fimages&fp=chrome#🇹🇼 Тайвань · Changhua · 0 Мбит/с · TROJAN
+vmess://eyJhZGQiOiJzYWFzLnNpbi5mYW4iLCJhaWQiOjAsImhvc3QiOiJjZjUuNjM0MTkzLnh5eiIsImlkIjoiMDhkOGEwMmYtMTE1Yi00ODRiLTgwNTUtMTQ5ODNlNGFkZDEzIiwibmFtZSI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDlDMDNDNyIsIm5ldCI6IndzIiwicGF0aCI6IjA4ZDhhMDJmLTExNWItNDg0Yi04MDU1LTE0OTgzZTRhZGQxMy12bSIsInBvcnQiOjgwLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDlDMDNDNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJjZjUuNjM0MTkzLnh5eiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇯🇵 Япония · Tokyo · 0 Мбит/с · VMESS
+vless://6cadd54d-e44d-445a-98a3-b839d844336c@139.28.169.103:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=nltimes.nl&fp=firefox&security=reality&pbk=aUOP5gJGQ1QFhdZuREZ8yosfPavFiJ6f_EySIBZ2WCE&sid=#🇭🇰 Гонконг · Tuenmen · 0 Мбит/с · Reality
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@186.241.190.9:19999#🇹🇯 TJ · Norak · 0 Мбит/с · SS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.197.9:19999#🇪🇪 Эстония · Таллин · 0 Мбит/с · SS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.86.208.18:19999#🇱🇹 Литва · Вильнюс · 0 Мбит/с · SS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@164.37.216.9:19999#🇰🇭 KH · Phnom Penh · 0 Мбит/с · SS
