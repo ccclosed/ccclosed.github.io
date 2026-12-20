@@ -1,10 +1,37 @@
-#profile-title: ⚡ VPN · 20.12 · до 0 Мбит/с
+#profile-title: ⚡ VPN · 21.12 · до 57 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
-#announce: Отбор 20.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://730eb8ee-703a-4796-9794-fab68c82381e@189.73.45.217:2083?type=grpc&serviceName=service-a109ab3baa4b#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS · ✅RU
-vless://730eb8ee-703a-4796-9794-fab68c82381e@187.55.20.211:2083?security=none&fp=&type=grpc&serviceName=service-a109ab3baa4b&packetEncoding=xudp&encryption=none#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · TLS · ✅RU
-vless://7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30@0beb557c63.xorvia.ir:443?encryption=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=y0ag4t.qevdul.ir&fp=chrome&alpn=h2%2Chttp%2F1.1#🌐 ? · 0 Мбит/с · TLS
-vless://7b7eb5c3-dc0c-4003-ac34-1aabea0cbe30@5b1884b0c7.xorvia.ir:443?encryption=none&security=tls&type=tcp&headerType=none&flow=xtls-rprx-vision&sni=f75264.qevdul.ir&fp=chrome&alpn=h2,http/1.1#🌐 ? · 0 Мбит/с · TLS
-vless://8cf7d1cd-95e1-4e79-a682-62a80f248d70@static.211.45.222.5.clients.your-server.de:443?security=tls&type=tcp&alpn=h2%2Chttp%2F1.1&sni=static.159.132.31.2.clients.your-server.de&fp=chrome&flow=xtls-rprx-vision#🌐 ? · 0 Мбит/с · TLS
+#announce: Отбор 21.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
+vless://3d7b3731-79e9-4c9e-b80e-ea639fdde608@50.7.169.245:443?security=tls&encryption=none&sni=app.streamru9.net&fp=firefox#🇳🇱 Нидерланды · Амстердам · 57 Мбит/с · TLS · ✅RU
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HqPCfh6YgQ0EgfCAyNjA2OjQ3MDA6OjY4MTA6ZTc4NCIsImFkZCI6InByb3VkLXNlcnZlcy1icm9hZGJhbmQtY292ZXJpbmcudHJ5Y2xvdWRmbGFyZS5jb20iLCJwb3J0IjoiNDQzIiwiaWQiOiI0MzBhNzg1Yi01ZWFmLTQyYTgtODNjMC03ZjA4YWE0MjYzOWEiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6Im5vbmUiLCJob3N0IjoicHJvdWQtc2VydmVzLWJyb2FkYmFuZC1jb3ZlcmluZy50cnljbG91ZGZsYXJlLmNvbSIsInBhdGgiOiIvNDMwYTc4NWItNWVhZi00MmE4LTgzYzAtN2YwOGFhNDI2MzlhLXZtIiwidGxzIjoidGxzIiwic25pIjoicHJvdWQtc2VydmVzLWJyb2FkYmFuZC1jb3ZlcmluZy50cnljbG91ZGZsYXJlLmNvbSJ9#🇨🇦 Канада · Montreal · 28 Мбит/с · VMESS · ✅RU
+hysteria2://51b65f72-7166-4af8-b27a-78ee047015dc@189.74.114.180:54183?sni=edge.rivenelo.top&fp=firefox&alpn=h3#🇳🇱 Нидерланды · Halfweg · 26 Мбит/с · QUIC · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@76.9.109.72:19999#🇺🇸 США · Denver · 25 Мбит/с · SS · ✅RU
+hy2://capadm258b1ab7%3AC4wYg47vEaPHbS7sk8CVhbXO@95.216.27.15:8447?insecure=1&obfs=salamander&obfs-password=RdUhzis2KPCYxV3y&sni=vpn.local#🇫🇮 Финляндия · Хельсинки · 24 Мбит/с · QUIC · ✅RU
+hy2://capadm258b1ab7%3AC4wYg47vEaPHbS7sk8CVhbXO@95.216.27.15:8446?insecure=1&obfs=salamander&obfs-password=RdUhzis2KPCYxV3y&sni=vpn.local#🇫🇮 Финляндия · Хельсинки · 24 Мбит/с · QUIC · ✅RU
+hy2://capadm541bb988%3A9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb#🇩🇪 Германия · Франкфурт · 22 Мбит/с · QUIC · ✅RU
+hy2://capadm7792ee98%3AbcyrI3aUI0DywVcBD169DxfA@57.131.38.163:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=gRYeRyVrYOvGGOxi#🇮🇹 Италия · Милан · 22 Мбит/с · QUIC · ✅RU
+hy2://capadm541bb988%3A9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb#🇩🇪 Германия · Франкфурт · 22 Мбит/с · QUIC · ✅RU
+hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:18241?sni=work.sywl2live.us&fp=edge&alpn=h3#🇷🇺 Россия · Москва · 21 Мбит/с · QUIC · ✅RU
+hysteria2://capadm402393c2%3AnAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8444?insecure=1&obfs=salamander&obfs-password=rmPifBmgj3g17UcS&sni=vpn.local#🇬🇧 Великобритания · London · 20 Мбит/с · QUIC · ✅RU
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.80:13337?insecure=1&sni=uk-tube-01.stre4m.net#🇬🇧 Великобритания · London · 20 Мбит/с · QUIC · ✅RU
+hysteria2://capadmae6e0190%3AmoJK4Js1rEdUv1eWIqyjX1QB@51.15.16.68:8447?insecure=1&obfs=salamander&obfs-password=HVD1C0uyo38mMz8B&sni=vpn.local#🇳🇱 Нидерланды · Харлем · 17 Мбит/с · QUIC · ✅RU
+hysteria2://f6eaca4f-23a2-4465-a4ee-3236a269331d@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox&alpn=h3#🇷🇺 Россия · Москва · 17 Мбит/с · QUIC · ✅RU
+hy2://capadma26f24cf%3AFJh3guz0LQX3EXu2KugIilZh@51.77.217.70:8444?insecure=1&obfs=salamander&obfs-password=4ZK10qYjPHLxpNwQ&sni=vpn.local#🇫🇷 Франция · Roubaix · 17 Мбит/с · QUIC · ✅RU
+hysteria2://capadm258b1ab7%3AC4wYg47vEaPHbS7sk8CVhbXO@95.216.27.15:8444?insecure=1&obfs=salamander&obfs-password=RdUhzis2KPCYxV3y&sni=vpn.local#🇫🇮 Финляндия · Хельсинки · 16 Мбит/с · QUIC · ✅RU
+hy2://capadm402393c2%3AnAtbMaTZhREvAsAS1afUty5W@51.89.194.151:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=rmPifBmgj3g17UcS#🇬🇧 Великобритания · London · 16 Мбит/с · QUIC · ✅RU
+vless://99324a44-8702-4a01-a400-cecddd6e2e0b@37.32.126.248:443?path=%2F%3Fed%3D2048&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=v2raycdn.dpdns.org&fp=chrome&type=ws&allowInsecure=0&sni=v2raycdn.dpdns.org#🇭🇰 Гонконг · Гонконг · 16 Мбит/с · TLS · ✅RU
+hy2://capadmf1d2526a%3AIsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8447?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=NJGeudnh1XyVY5AB#🇮🇳 Индия · Mumbai · 12 Мбит/с · QUIC · ✅RU
+hy2://capadmf1d2526a%3AIsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=NJGeudnh1XyVY5AB#🇮🇳 Индия · Mumbai · 12 Мбит/с · QUIC · ✅RU
+hy2://capadm0121188a%3AmF0JwWCUwwH2iVUJLhUfDL20@66.70.179.198:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=B50trH7TnbvvBsqf#🇨🇦 Канада · Montreal · 10 Мбит/с · QUIC · ✅RU
+hy2://capadmf1d2526a%3AIsKN4g2zs8HJo5yTpNcg3YZ1@194.61.31.126:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=NJGeudnh1XyVY5AB#🇮🇳 Индия · Mumbai · 10 Мбит/с · QUIC · ✅RU
+hysteria2://capadm541bb988%3A9jJe6TXbuhsCIr5HoIRDrqK0@89.163.239.238:8444?insecure=1&obfs=salamander&obfs-password=lBMApke34h6s7Lsb&sni=vpn.local#🇩🇪 Германия · Франкфурт · 8 Мбит/с · QUIC · ✅RU
+hy2://Qgzr9bt3Mk1I7JBPePZa1Q%3D%3D@8.209.253.145:16888?insecure=1&sni=8.209.253.145#🇯🇵 Япония · Tokyo · 7 Мбит/с · QUIC · ✅RU
+hysteria2://c877423b-e4de-4dfc-a256-58fb77d3e0bf@103.73.67.112:8402?insecure=1#🇭🇰 Гонконг · Гонконг · 6 Мбит/с · QUIC · ✅RU
+hysteria2://64408419-5547-4e86-a5f9-0a7348e7ca79@85.192.30.117:8451?sni=rus.crovani.com&fp=firefox&alpn=h3#🇵🇱 Польша · Варшава · 4 Мбит/с · QUIC · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.102.239.195:19999#🌐 ? · 0 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@162.251.60.93:19999#🌐 ? · 32 Мбит/с · SS
+hy2://capadm912be8e6%3AIltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB#🇪🇸 Испания · Madrid · 14 Мбит/с · QUIC
+hysteria2://capadm912be8e6%3AIltQihbQs5HQrO3J4vklsQs9@212.227.235.66:8444?insecure=1&obfs=salamander&obfs-password=BRSoROSPGCIHlaUB&sni=vpn.local#🇪🇸 Испания · Madrid · 14 Мбит/с · QUIC
+hysteria2://capadm0121188a%3AmF0JwWCUwwH2iVUJLhUfDL20@66.70.179.198:8446?sni=vpn.local&obfs=salamander&obfs-password=B50trH7TnbvvBsqf&insecure=1#🇨🇦 Канада · Montreal · 14 Мбит/с · QUIC
+hy2://f87376e17da040ed04c9665ce8972930@138.2.73.238:50160?insecure=1&sni=138.2.73.238#🇸🇬 Сингапур · Сингапур · 7 Мбит/с · QUIC
