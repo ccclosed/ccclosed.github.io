@@ -1,10 +1,25 @@
-#profile-title: ⚡ VPN · 23.12 · до 15 Мбит/с
+#profile-title: ⚡ VPN · 23.12 · до 13 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 23.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.18:19999#🇺🇸 США · Redwood City · 15 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.81:19999#🇺🇸 США · Лос-Анджелес · 0 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@147.136.86.18:19999#🇳🇵 NP · Kathmandu · 0 Мбит/с · SS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@147.136.86.9:19999#🌐 ? · 0 Мбит/с · SS
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6Wjh5eTNtclROZ2dnYStFRnQ2WU9Oa29tMHBoTHJnejNBTzVFWUJpbFFJOD0@18.203.221.205:443#🌐 ? · 0 Мбит/с · SS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.99:19999#🇺🇸 США · Dallas · 13 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.117:19999#🇺🇸 США · Лос-Анджелес · 12 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND1ANjguNjcuMTk5LjE4OjE5OTk5#🇺🇸 США · Atlanta · 11 Мбит/с · SS · ✅RU
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.82:13337?insecure=1&sni=128.254.186.82#🇬🇧 Великобритания · London · 8 Мбит/с · QUIC · ✅RU
+vless://45e66283-51ea-4184-8104-bef27b73b989@84.75.64.108:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=WgZwocWa7C-smuu-d1SreoeSHICZ-MTilrIA5XQ0lmY&security=reality&sid=44c5c40fa91e2b97&sni=bcd707t.es21.hopnode.icu&type=tcp#🇪🇸 Испания · Madrid · 7 Мбит/с · Reality · ✅RU
+vless://4a73fd79-d0b6-439b-92ad-aa5b25b008e7@95.56.251.134:8443?security=reality&fp=firefox&pbk=gNIk9M0_JAgXNkEoWxPFBkZYyLBSbXEyRgpTg63W8xE&sid=19aa25f681923dc8&sni=2.dzen-kz-1.com&encryption=none&type=tcp#🇰🇿 Казахстан · Pavlodar · 6 Мбит/с · Reality · ✅RU
+vless://5e080dc4-90ba-4cf1-b87b-cb6c1618c441@212.2.34.190:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk&sid=9efb5271d6c5a1c1&sni=3f5607t.nl16.dunmore.icu#🇳🇱 Нидерланды · Амстердам · 5 Мбит/с · Reality · ✅RU
+hy2://1671a252e2a97dc2bda4e515475931da@132.226.226.189:50160?insecure=1&sni=132.226.226.189%252ckr#🇰🇷 Корея · Сеул · 5 Мбит/с · QUIC · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@178.93.212.153:19999#🇨🇦 Канада · Торонто · 2 Мбит/с · SS · ✅RU
+vmess://eyJ2IjoiMiIsInBzIjoi8J+HufCfh7cgVHVya2V5LCBJc3RhbmJ1bCB8IFtCTF0iLCJhZGQiOiIxNzYuNTMuMTcuMTIyIiwicG9ydCI6IjQ0MyIsImlkIjoiNjczYTk0ZjctNTA0ZS00M2NjLThlNGUtNmMzODA4NmU2OTZlIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ0Y3AiLCJ0eXBlIjoibm9uZSIsImhvc3QiOiIiLCJwYXRoIjoiIiwidGxzIjoidGxzIiwic25pIjoiZnJlZS5lcnRlYmF0Z29vc3Rhci5pciIsImZwIjoiZmlyZWZveCIsImFscG4iOiIifQ==#🇹🇷 Турция · Стамбул · 2 Мбит/с · VMESS · ✅RU
+vless://ad3db5b6-8a0d-40f1-a5de-ccabc4673fec@56.228.123.231:443?type=ws&security=tls&encryption=none&sni=aws56-010d.ir-learn.com&fp=chrome&alpn=http%2F1.1&path=%2FCpanel%2FApi%2FLogs%2Fkey%3Dkfakbac0oj2hswg6rnqde5rddvgkfpi2oc0nl8jln1lmb1g5yff3za28v0y1ht0c#🇸🇪 Швеция · Stockholm · 2 Мбит/с · TLS · ✅RU
+vless://8fc5c745-cc94-42f1-b162-9e8c58701ec7@99.80.253.204:443?type=ws&security=tls&encryption=none&sni=aws59-8a46.ir-learn.com&fp=chrome&alpn=http%2F1.1&path=%2FCpanel%2FApi%2FLogs%2Fkey%3D93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opag#🇮🇪 Ирландия · Dublin · 2 Мбит/с · TLS · ✅RU
+trojan://9fee1c7e-4392-4ae2-8366-32b113b80c8b@tw.wuotanz.xyz:443/?type=ws&amp;security=tls&amp;sni=tw.wuotanz.xyz&amp;allowInsecure=1&amp;fp=chrome#🇹🇼 Тайвань · Taipei · 1 Мбит/с · TROJAN · ✅RU
+hysteria2://a4c774e7-eb99-4f88-bad8-7130fe2edacc@46.8.210.117:14231?sni=work.sywl2live.us&fp=firefox&alpn=h3#🇷🇺 Россия · Москва · 1 Мбит/с · QUIC · ✅RU
+vless://33ad0b97-01c5-48b0-8530-440b90e756aa@www.hcaptcha.com:80?security=none&type=ws&path=%2F&host=worker3.faniw6556.workers.dev&packetEncoding=xudp&sni=www.hcaptcha.com#🇭🇰 Гонконг · Гонконг · 0 Мбит/с · TLS · ✅RU
+vless://88c4fd2a-f8a8-49cd-a994-3c1f4cbf3ac8@45.144.178.138:443?security=reality&sni=jitsi3.cdnvk.website&fp=firefox&pbk=mTQ8wOdfbwu2HaCzdKs2gKjFo1OE8o8vaturCrOpI1c&sid=a1b2c3d4e5f60718&type=xhttp&host=jitsi3.cdnvk.website&path=%2Fexternal_api%2F&mode=packet-up&extra=%7B%22scMaxEachPostBytes%22%3A%22300000-400000%22%2C%22scMinPostsIntervalMs%22%3A%2220-50%22%2C%22xmux%22%3A%7B%22cMaxReuseTimes%22%3A0%2C%22hKeepAlivePeriod%22%3A0%2C%22hMaxRequestTimes%22%3A0%2C%22hMaxReusableSecs%22%3A%221800-3000%22%2C%22maxConcurrency%22%3A0%2C%22maxConnections%22%3A2%7D%7D&allowInsecure=0#🇬🇧 Великобритания · London · 1 Мбит/с · Reality
+vless://4054fdc2-ee80-4419-8a8e-d937df4719e2@176.108.249.63:443?flow=xtls-rprx-vision&security=reality&sni=free.nalumi.site&fp=firefox&pbk=drY21DHNOr6ezJLA2B10mzTExeJ9-gVBfTBNLwVBtWI&encryption=none&type=tcp#🌐 ? · 0 Мбит/с · Reality
+vless://04bceda2-98aa-4de4-bdf5-868773e552bb@45.132.179.81:443?security=reality&encryption=none&pbk=p7hAMp-JGcXnIBeblvzthsNHE-sA0ezvShDxASW5oQw&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=ru-out.eclipsecore.is&sid=c167e57472d8b20e#🌐 ? · 0 Мбит/с · Reality
+trojan://rtnh-WQg1NoSn3w5Wgvat_w1bbVKXz7n@nl42.x8lab.org:9443?sni=patch.8ipgames.net&peer=patch.8ipgames.net&security=tls#🌐 ? · 0 Мбит/с · TROJAN
+vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@bcfac2g.pl4.fernpath.top:443?type=grpc&security=reality&fp=firefox&pbk=dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY&sid=ed2826587d6cd9a7&sni=bcfac2g.pl4.fernpath.top&serviceName=a3bc68a87656&spx=/#🇵🇱 Польша · Варшава · 0 Мбит/с · Reality
