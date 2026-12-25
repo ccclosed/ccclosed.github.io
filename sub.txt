@@ -1,13 +1,24 @@
-#profile-title: ⚡ VPN · 26.12 · до 1 Мбит/с
+#profile-title: ⚡ VPN · 26.12 · до 2 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 26.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🌐 ? · 1 Мбит/с · Reality · ✅RU
-vless://0be2a8a5-4f28-4944-d196-799559e02469@bin.khirss.ir:80?path=/er=2048&security=none&encryption=none&host=clo.khirss.ir&type=httpupgrade#🇩🇪 Германия · Фалькенштайн · 0 Мбит/с · TLS · ✅RU
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🇩🇪 Германия · Лимбург · 1 Мбит/с · Reality · ✅RU
+vless://bc28780a-98a3-409f-9343-70bf2260f31e@196.240.4.34:443?encryption=none&type=xhttp&security=tls&sni=bc28780a.ferrin.uk&fp=firefox&path=/&mode=auto#🇳🇱 Нидерланды · Амстердам · 1 Мбит/с · TLS · ✅RU
+vless://fdd8f4d0-4500-11ef-8227-1577c1651679@104.17.3.81:80?fp=unsafe&host=sg-vless-ws.bypass.id&path=%2F%2Fworryfree&security=none&type=ws#🇸🇬 Сингапур · Сингапур · 1 Мбит/с · TLS · ✅RU
+hysteria2://f02a875a-844b-44ed-9052-fb122ad88473@74.0.60.46:443/?sni=nld3.pink-service.ru#🇺🇸 США · Toledo · 1 Мбит/с · QUIC · ✅RU
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?alpn=http/1.1&encryption=none&fp=edge&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#🇹🇼 Тайвань · Taoyuan · 0 Мбит/с · TLS · ✅RU
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7452?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#🇩🇪 Германия · Лимбург · 0 Мбит/с · Reality · ✅RU
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.144:19999#🇺🇸 США · Лос-Анджелес · 0 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.99:19999#🇺🇸 США · Лос-Анджелес · 0 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.135:19999#🇺🇸 США · Лос-Анджелес · 0 Мбит/с · SS · ✅RU
-vmess://eyJhZGQiOiJzb25ncy1hc3N1bWUtc2xpZGUtZXhwbGFpbi50cnljbG91ZGZsYXJlLmNvbSIsImFpZCI6IjAiLCJob3N0Ijoic29uZ3MtYXNzdW1lLXNsaWRlLWV4cGxhaW4udHJ5Y2xvdWRmbGFyZS5jb20iLCJpZCI6IjJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYSIsIm5ldCI6IndzIiwicGF0aCI6Ii8yYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEtdm0iLCJwb3J0IjoiNDQzIiwicHMiOiJ2MmdvIHwg8J+HrfCfh7AgSEsgfCBWTUVTUyB8IDk1MyIsInNjeSI6ImF1dG8iLCJzbmkiOiJzb25ncy1hc3N1bWUtc2xpZGUtZXhwbGFpbi50cnljbG91ZGZsYXJlLmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#🌐 ? · 1 Мбит/с · VMESS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.198:19999#🌐 ? · 0 Мбит/с · SS
-vless://61e35d06-e0a2-4088-bc62-cd0433cc3ff1@201.8.80.243:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=ro2.wlvpn.store&pbk=43VFJrLFJ70ULVO_i4mG3zrlCgOCVpPhKFqwdhdacEU&fp=firefox&spx=/#🇷🇴 Румыния · Бухарест · 0 Мбит/с · Reality
+vless://7914b0c4-dbef-437c-8034-13f45ea204ea@cdn34244.whitenw.net:7443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=passport.yandex.ru&alpn=networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-channel@.networld_vpn-&fp=chrome&security=reality&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&sid=190c27ae5f2e4d2c#🇩🇪 Германия · Лимбург · 0 Мбит/с · Reality · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.252.128.36:19999#🇺🇸 США · Redwood City · 0 Мбит/с · SS · ✅RU
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇫🇷 Франция · Paris · 0 Мбит/с · TLS · ✅RU
+vless://c5149fb1-c873-426a-86ba-3f1bea8fa06d@n778.webasterix.com:443?encryption=none&type=tcp&security=tls&sni=game778.nitecore-apps.com&fp=firefox#🇬🇧 Великобритания · London · 0 Мбит/с · TLS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.124.168.18:19999#🇸🇬 Сингапур · Сингапур · 2 Мбит/с · SS
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#🌐 ? · 1 Мбит/с · TLS
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#🌐 ? · 1 Мбит/с · TLS
+vless://54a84681-99f5-4cff-b42a-832746b0877d@blog.cloudflare.com:443?security=tls&sni=xx.jimobenpao.com&alpn=http/1.1&fp=chrome&type=ws&path=/&host=xx.jimobenpao.com&packetEncoding=xudp&encryption=none#🌐 ? · 0 Мбит/с · TLS
+vmess://eyJhZGQiOiJzYWFzLnNpbi5mYW4iLCJhaWQiOjAsImhvc3QiOiJjZjUuNjM0MTkzLnh5eiIsImlkIjoiMDhkOGEwMmYtMTE1Yi00ODRiLTgwNTUtMTQ5ODNlNGFkZDEzIiwibmFtZSI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDlDMDNDNyIsIm5ldCI6IndzIiwicGF0aCI6IjA4ZDhhMDJmLTExNWItNDg0Yi04MDU1LTE0OTgzZTRhZGQxMy12bSIsInBvcnQiOjgwLCJwcyI6IkNBIPCfh6jwn4emIHwgQFJheWRpa2FseCB8IDlDMDNDNyIsInNjeSI6ImF1dG8iLCJzbmkiOiJjZjUuNjM0MTkzLnh5eiIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇯🇵 Япония · Tokyo · 0 Мбит/с · VMESS
+vless://8d351be1-e2af-4d0d-84d2-0238b5c3382b@jp10.mtf.llc:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=xQ7dFzeZdkQcWLK9OOB-ukBxAyC188NknK2-V2aM0Ag&sid=0d05a12379880183&sni=www.softbank.jp&host=www.softbank.jp#🇯🇵 Япония · Minato · 0 Мбит/с · Reality
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.124.168.9:19999#🇸🇬 Сингапур · Сингапур · 0 Мбит/с · SS
+hysteria2://7914b0c4-dbef-437c-8034-13f45ea204ea@althys2.superbuba.top:44445?sni=althys2.superbuba.top#🇩🇪 Германия · Франкфурт · 1 Мбит/с · QUIC
