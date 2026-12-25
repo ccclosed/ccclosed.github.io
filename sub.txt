@@ -1,21 +1,15 @@
-#profile-title: ⚡ VPN · 25.12 · до 14 Мбит/с
+#profile-title: ⚡ VPN · 25.12 · до 7 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 25.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-vless://a1e766a0-bc27-4d08-a462-98ac9e26db31@141.133.193.51:444?type=xhttp&security=reality&fp=firefox&pbk=0u9w0rv8crXDlW7ylRKWAqWBmkvDWF1dMEXhxda9w0M&sid=a1b2c3d4&sni=ads.x5.ru&path=%2Fgrpc&host=ads.x5.ru&mode=auto&encryption=none#🇺🇸 США · Нью-Йорк · 14 Мбит/с · Reality · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.72:19999#🇺🇸 США · Dallas · 11 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@216.122.186.63:19999#🇺🇸 США · Atlanta · 8 Мбит/с · SS · ✅RU
-vless://54a84681-99f5-4cff-b42a-832746b0877d@www.npmjs.com:443?alpn=http%2F1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws&ech=cloudflare-ech.com%2Bhttps%3A%2F%2F8.8.4.4%2Fdns-query#🇸🇬 Сингапур · Сингапур · 7 Мбит/с · TLS · ✅RU
-vless://5c787b48-c832-46af-be87-56baad46ea66@87.239.110.144:52781?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=9XC5bnhZFqPfxxn4K-kcdr8OQag2jSGI_xJm97kDZVU&security=reality&sid=f4ce58ed19c07321&sni=i5sxivlh.fi1.druvaen.co.uk#🇫🇮 Финляндия · Хельсинки · 7 Мбит/с · Reality · ✅RU
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7452?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&spx=%2F&type=raw#🇩🇪 Германия · Лимбург · 6 Мбит/с · Reality · ✅RU
-vless://7914b0c4-dbef-437c-8034-13f45ea204ea@185.86.147.201:7443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=0w339GBhpDiYwa9Wgqu3z3epu8dHAzeYUFXPtvzK8To&security=reality&sid=190c27ae5f2e4d2c&sni=passport.yandex.ru&type=raw#🇩🇪 Германия · Лимбург · 2 Мбит/с · Reality · ✅RU
-vmess://eyJ2IjoiMiIsInBzIjoiSlAg8J+Hr/Cfh7UgfCBAUmF5ZGlrYWx4IHwgMTUzNzkxIiwiYWRkIjoiMTI2LjI1LjY5LjI0MSIsInBvcnQiOiIyMDgyIiwiaWQiOiIzYjgxOTQ3MS1jYjM4LTQxYTgtYWQxMS04MTMyNWJjMTZlZTMiLCJhaWQiOiIwIiwic2N5IjoiYXV0byIsIm5ldCI6IndzIiwidHlwZSI6IiIsInRscyI6IiIsImFscG4iOiIiLCJwYXRoIjoiLzNiODE5NDcxLWNiMzgtNDFhOC1hZDExLTgxMzI1YmMxNmVlMy12bSIsImhvc3QiOiJ3d3cuYmluZy5jb20ifQ==#🇯🇵 Япония · Minato · 0 Мбит/с · VMESS · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.91.91.123:443#🌐 ? · 0 Мбит/с · SS · ✅RU
-vmess://eyJhZGQiOiI5NC4xODIuMTQ3LjI1MCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4NDkzNDU5NC05NmMxLTRiMGUtYjgxYy1mZTA2YTYxM2VjY2UiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjYzMjg4IiwicHMiOiJJUiDwn4eu8J+HtyB8IEBSYXlkaWthbHggfCBGMjU2QjgiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9#🌐 ? · 7 Мбит/с · VMESS
-vless://9168f445-80c2-4f08-b907-4d33c11ee527@bridge.cxhub.su:243?security=reality&encryption=none&flow=xtls-rprx-vision&sni=luxe.warsa.site&fp=firefox&pbk=u60VyvMtx43qZ4LXAax3MYpwCPIhmUJaCcCw4912Bk4&sid=f30326a091ba43cd#🌐 ? · 0 Мбит/с · Reality
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.242.20.16:52014?security=reality&type=tcp&sni=cloudflare.com&fp=random&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#🇲🇽 Мексика · Mexico City · 0 Мбит/с · Reality
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.25:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Бразилия · Сан-Паулу · 0 Мбит/с · Reality
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.52:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Бразилия · Сан-Паулу · 0 Мбит/с · Reality
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@151.244.213.7:52014?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#🇧🇷 Бразилия · Сан-Паулу · 0 Мбит/с · Reality
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0=@51.44.16.223:443#🇩🇪 Германия · Франкфурт · 0 Мбит/с · SS
+hysteria2://3ee091ca-ab9c-11ef-a791-f23c9164ca5d@112.120.123.129:443?sni=51a9914d-tpneo0-tpkogt-1ryup.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 7 Мбит/с · QUIC · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#🇺🇸 США · Atlanta · 1 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#🇺🇸 США · Seattle · 1 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999#🇺🇸 США · Лос-Анджелес · 1 Мбит/с · SS · ✅RU
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇩🇪 Германия · Франкфурт · 1 Мбит/с · TLS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.249.164.9:19999#🌐 ? · 0 Мбит/с · SS · ✅RU
+vmess://eyJ2IjoiMiIsInBzIjoiU0NQfEhLfHx8MTQwNTEwMDR8c2hhcmVjZW50cmVwcm98VjJyYXlDaCIsImFkZCI6InNvbmdzLWFzc3VtZS1zbGlkZS1leHBsYWluLnRyeWNsb3VkZmxhcmUuY29tIiwicG9ydCI6IjQ0MyIsImlkIjoiMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6InNvbmdzLWFzc3VtZS1zbGlkZS1leHBsYWluLnRyeWNsb3VkZmxhcmUuY29tIiwicGF0aCI6Ii8yYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEtdm0iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJzb25ncy1hc3N1bWUtc2xpZGUtZXhwbGFpbi50cnljbG91ZGZsYXJlLmNvbSJ9#🌐 ? · 1 Мбит/с · VMESS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.119.143.11:19999#🇵🇭 PH · Makati City · 0 Мбит/с · SS
+trojan://740628@136.175.177.136:8443?allowInsecure=1&sni=sj.cestbon.work#🌐 ? · 0 Мбит/с · TROJAN
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.83.171.18:19999#🇭🇰 Гонконг · Гонконг · 0 Мбит/с · SS
