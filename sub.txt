@@ -1,15 +1,17 @@
-#profile-title: ⚡ VPN · 25.12 · до 7 Мбит/с
+#profile-title: ⚡ VPN · 25.12 · до 3 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 25.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-hysteria2://3ee091ca-ab9c-11ef-a791-f23c9164ca5d@112.120.123.129:443?sni=51a9914d-tpneo0-tpkogt-1ryup.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 7 Мбит/с · QUIC · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@68.67.199.72:19999#🇺🇸 США · Atlanta · 1 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#🇺🇸 США · Seattle · 1 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.9:19999#🇺🇸 США · Лос-Анджелес · 1 Мбит/с · SS · ✅RU
-vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇩🇪 Германия · Франкфурт · 1 Мбит/с · TLS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.249.164.9:19999#🌐 ? · 0 Мбит/с · SS · ✅RU
-vmess://eyJ2IjoiMiIsInBzIjoiU0NQfEhLfHx8MTQwNTEwMDR8c2hhcmVjZW50cmVwcm98VjJyYXlDaCIsImFkZCI6InNvbmdzLWFzc3VtZS1zbGlkZS1leHBsYWluLnRyeWNsb3VkZmxhcmUuY29tIiwicG9ydCI6IjQ0MyIsImlkIjoiMmE0ZDI0YmYtMzY3YS00OTUxLWJmZTYtNTBjN2EwYmRiNWVhIiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6InNvbmdzLWFzc3VtZS1zbGlkZS1leHBsYWluLnRyeWNsb3VkZmxhcmUuY29tIiwicGF0aCI6Ii8yYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEtdm0iLCJ0bHMiOiJ0bHMiLCJzbmkiOiJzb25ncy1hc3N1bWUtc2xpZGUtZXhwbGFpbi50cnljbG91ZGZsYXJlLmNvbSJ9#🌐 ? · 1 Мбит/с · VMESS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@217.119.143.11:19999#🇵🇭 PH · Makati City · 0 Мбит/с · SS
-trojan://740628@136.175.177.136:8443?allowInsecure=1&sni=sj.cestbon.work#🌐 ? · 0 Мбит/с · TROJAN
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@87.83.171.18:19999#🇭🇰 Гонконг · Гонконг · 0 Мбит/с · SS
+vless://c848f830-00f8-49dd-a287-9f16fe7e0911@my.kempekl.online:443?alpn=http/1.1&fp=chrome&host=my.kempekl.online&path=/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9&security=tls&sni=my.kempekl.online&type=ws#🇩🇪 Германия · Франкфурт · 3 Мбит/с · TLS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#🇺🇸 США · Seattle · 2 Мбит/с · SS · ✅RU
+vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.134.117:443?alpn=http/1.1&encryption=none&fp=edge&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#🇸🇬 Сингапур · Сингапур · 2 Мбит/с · TLS · ✅RU
+vmess://eyJhZGQiOiI5NC4xODIuMTQ3LjI1MCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI4NDkzNDU5NC05NmMxLTRiMGUtYjgxYy1mZTA2YTYxM2VjY2UiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjYzMjg4IiwicHMiOiJ2MmdvIHwg8J+HrvCfh7cgSVIgfCBWTUVTUyB8IDYzNyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#🇳🇱 Нидерланды · Амстердам · 2 Мбит/с · VMESS · ✅RU
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6eTlScUdsbTNEeHd2bUZ4bCt3bWJDY0NreGRONmduRlU3Uk5kMDIrdTNycz0=@34.242.86.74:443#🇩🇪 Германия · Франкфурт · 1 Мбит/с · SS · ✅RU
+vless://cd17e7f3-c47a-4e11-af3b-502ae0ba8e0a@52.84.150.59:443?type=xhttp&security=tls&fp=chrome&sni=cfftt.marzex-server.sbs&host=cfftt.marzex-server.sbs&mode=packet-up#🇩🇪 Германия · Saarbrücken · 1 Мбит/с · TLS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.182.72:19999#🇺🇸 США · Dallas · 0 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.252.128.45:19999#🇺🇸 США · Redwood City · 0 Мбит/с · SS · ✅RU
+vless://953b1e3b-89c6-4c44-9cd7-1d44c2f5dbfc@217.16.29.65:10443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fmediansk&security=tls&sni=web.max.vapery.ru&type=ws#🇪🇪 Эстония · Таллин · 0 Мбит/с · TLS · ✅RU
+vless://54a84681-99f5-4cff-b42a-832746b0877d@www.wto.org:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#🌐 ? · 0 Мбит/с · TLS · ✅RU
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.141.39:443#🌐 ? · 0 Мбит/с · SS · ✅RU
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.57.14:443#🌐 ? · 0 Мбит/с · SS · ✅RU
