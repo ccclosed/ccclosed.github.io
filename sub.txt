@@ -1,26 +1,15 @@
-#profile-title: ⚡ VPN · 26.12 · до 46 Мбит/с
+#profile-title: ⚡ VPN · 26.12 · до 25 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 26.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpZeGNMS0tKUVh4UVlvamFG@185.184.128.1:22#🇩🇪 Германия · Франкфурт · 46 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@136.176.124.9:19999#🇷🇺 Россия · Москва · 26 Мбит/с · SS · ✅RU
-hy2://capadm541bb988%3AfWmRfOcUWJW7wS1SGhbAI1wv@89.163.239.238:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=3EVwb0oCVHdstdqF#🇩🇪 Германия · Франкфурт · 21 Мбит/с · QUIC · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.198:19999#🇺🇸 США · Atlanta · 21 Мбит/с · SS · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.91.91.123:443#🌐 ? · 20 Мбит/с · SS · ✅RU
-vmess://eyJ2IjogIjIiLCAicHMiOiAiXHVkODNjXHVkZGVlXHVkODNjXHVkZGY3SVItXHVkODNkXHVkZTgwQFZQTmluZTEiLCAiYWRkIjogIjE3OC4yMzkuMTU3LjQiLCAicG9ydCI6ICIxOTk0NiIsICJpZCI6ICJmODRiYzUwZS04Yjg2LTQ0ODQtYmY2OS01YzljNTQ2OGNiYjUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogIiJ9#🇳🇱 Нидерланды · Eygelshoven · 18 Мбит/с · VMESS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.144:19999#🇺🇸 США · Лос-Анджелес · 17 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.18:19999#🇺🇸 США · Atlanta · 15 Мбит/с · SS · ✅RU
-vmess://eyJhZGQiOiI1Ny4xMjguMTY0LjIxIiwiYWlkIjoiMCIsImhvc3QiOiJodHRwcy5odHRwLnd3dy5uZXQuY29tLnJhbXNleXYyLmlyLiIsImlkIjoiMjU2ODg5YmQtODdmNy00Y2I1LTg4NDItYzRmZTQyYTExODI5IiwibmV0Ijoid3MiLCJwYXRoIjoiL2QzZDNMbWx5WVc1b2IzTjBMbU52YlE9PT9lZD0yNTYwIiwicG9ydCI6IjgwIiwicHMiOiIyMzI0IHwg8J+HrPCfh6cgVW5pdGVkIEtpbmdkb20gfCBbMjkwbXMwLjBtYnBzXSB8IPCfj7QgQmxhY2sgfCBURzogQEZsYXJlRmVlZHRnIiwic2N5IjoiYXV0byIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIifQ#🇬🇧 Великобритания · Erith · 12 Мбит/с · VMESS · ✅RU
-hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@23.81.37.216:2443?sni=wa.freeguard.org#🇬🇧 Великобритания · Croydon · 12 Мбит/с · QUIC · ✅RU
-vless://cc6d1712-d08a-4462-b468-772f3aa772d9@203.57.51.177:8443?security=none&type=ws&path=%2F&host=203.57.51.177#🇦🇺 Австралия · Brisbane · 11 Мбит/с · TLS · ✅RU
+hy2://capadm541bb988%3AfWmRfOcUWJW7wS1SGhbAI1wv@89.163.239.238:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=3EVwb0oCVHdstdqF#🇩🇪 Германия · Франкфурт · 25 Мбит/с · QUIC · ✅RU
+hysteria2://fuONZkOyTqFgecj0pfrlpP12@130.78.30.86:8445?sni=app.cdninkerov.ru#🇵🇱 Польша · Варшава · 16 Мбит/с · QUIC · ✅RU
 hy2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM#🇨🇦 Канада · Montreal · 11 Мбит/с · QUIC · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@202.50.253.92:19999#🇮🇹 Италия · Милан · 10 Мбит/с · SS · ✅RU
-hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@117.18.125.227:33000?sni=hy0.kipfel.dev&insecure=0#🇹🇭 Таиланд · Bang Bo District · 8 Мбит/с · QUIC · ✅RU
-hy2://oracle_hy2_pass_2026@129.225.181.46:8443?insecure=1&sni=129.225.181.46#🇯🇵 Япония · Osaka · 8 Мбит/с · QUIC · ✅RU
-hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000#🇧🇷 Бразилия · Vinhedo · 6 Мбит/с · QUIC · ✅RU
-hysteria2://1beb216e3f60aea9555dae60d219a5ca@152.69.231.175:50160?insecure=1&sni=152.69.231.175#🇰🇷 Корея · Chuncheon · 5 Мбит/с · QUIC · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0=@8.211.10.54:443#🌐 ? · 0 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@172.99.189.212:19999#🌐 ? · 0 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@217.119.143.11:19999#🇵🇭 PH · Makati City · 19 Мбит/с · SS
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@91.196.163.185:443?encryption=none&fp=chrome&host=uk1.connectsuite.org&path=/cdn-cgi/ws&security=tls&sni=uk1.connectsuite.org&type=ws#🇬🇧 Великобритания · London · 0 Мбит/с · TLS
+hysteria2://vn6ur865fuguzrhm@156.231.116.252:10646?obfs=salamander&obfs-password=bstvav34c52yyiry&sni=156.231.116.252#🇯🇵 Япония · Tokyo · 6 Мбит/с · QUIC · ✅RU
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy0.kipfel.dev:33000?sni=hy0.kipfel.dev#🇸🇬 Сингапур · Сингапур · 6 Мбит/с · QUIC · ✅RU
+hysteria2://dongtaiwang.com@198.247.124.187:23456?insecure=1&sni=198.247.124.187#🇺🇸 США · San Jose · 4 Мбит/с · QUIC · ✅RU
+hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@43.160.210.232:33000?sni=hy0.kipfel.dev#🇸🇬 Сингапур · Сингапур · 2 Мбит/с · QUIC · ✅RU
+trojan://ASoZeIVwzX4w4wxwig@uk-1.tr202605.com:443?security=tls&fp=&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
+trojan://RJbtIstwtcU5buDY3r@194.124.216.175:443?security=tls&sni=nl-4.tr202604.com&fp=android&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
+trojan://6e1b9a65-884f-3aa9-9469-bf6ec0f08610@taifo01a.kbservice.club:443?sni=45.32.28.232&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
