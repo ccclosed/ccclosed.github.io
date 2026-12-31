@@ -1,18 +1,23 @@
-#profile-title: ⚡ VPN · 31.12 · до 1 Мбит/с
+#profile-title: ⚡ VPN · 01.01 · до 7 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
-#announce: Отбор 31.12: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.234:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&security=tls&sni=api.push.apple.com#🇳🇱 Нидерланды · Амстердам · 1 Мбит/с · QUIC · ✅RU
-hysteria2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.50.121:47751?obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&security=tls&sni=api.push.apple.com#🇳🇱 Нидерланды · Амстердам · 1 Мбит/с · QUIC · ✅RU
+#announce: Отбор 01.01: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#🇺🇸 США · Seattle · 7 Мбит/с · SS · ✅RU
+hysteria2://91df5a86-fcdd-11ef-94aa-f23c913c8d2b@50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com:443?insecure=1&sni=50b839ae-tmm5c0-tuklme-ueq.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 6 Мбит/с · QUIC · ✅RU
+hysteria2://f7d95364-607b-11ee-93af-f23c91369f2d@e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com:443?insecure=1&sni=e49952e3-tmm5c0-tv7zgh-1ijh5.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 6 Мбит/с · QUIC · ✅RU
+hysteria2://2c01eae6-0b6a-11ee-a058-f23c91369f2d@12fbf518-tmm5c0-tzkd63-1jr1u.hk3.hyhuawei.com:443?insecure=1&sni=12fbf518-tmm5c0-tzkd63-1jr1u.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 6 Мбит/с · QUIC · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#🇺🇸 США · Лос-Анджелес · 1 Мбит/с · SS · ✅RU
+hysteria2://cba11bd8-5b5f-436b-a006-3df053b31a83@arena-pl.lalibobi.online:443?sni=arena-pl.lalibobi.online#🇵🇱 Польша · Варшава · 1 Мбит/с · QUIC · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA@a-12def5266318.auivert.ir:1443#🇨🇦 Канада · Торонто · 1 Мбит/с · SS · ✅RU
+hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@79.133.126.136:47751?sni=api.push.apple.com&insecure=1&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY#🇳🇱 Нидерланды · Амстердам · 1 Мбит/с · QUIC · ✅RU
 vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#🇩🇪 Германия · Франкфурт · 0 Мбит/с · TLS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#🇺🇸 США · Лос-Анджелес · 0 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@173.232.201.9:19999#🇺🇸 США · Seattle · 0 Мбит/с · SS · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo1MmQ5NGFkZTE4MzZlYzQwMjRmN2I2YWJiNjc2NWEwMA@a-12def5266318.auivert.ir:1443#🇨🇦 Канада · Торонто · 0 Мбит/с · SS · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.176.135:443#🇩🇪 Германия · Франкфурт · 0 Мбит/с · SS · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTp0dW5uZWwtZ2h1Z2Zkcw==@194.15.115.25:8444#🇸🇬 Сингапур · Сингапур · 0 Мбит/с · SS
-trojan://2LveMLnhVdVZGxMknLo46bpC3JVKq47N@static.24ip.me:443?alpn=h2%2Chttp%2F1.1&security=tls&sni=static.24ip.me&type=tcp&fp=firefox#🌐 ? · 0 Мбит/с · TROJAN
-trojan://2ee85121-31de-4581-a492-eb00f606e392@45.91.171.116:443/?type=tcp&security=tls&sni=sto.freeguard.org#🌐 ? · 0 Мбит/с · TROJAN
-trojan://AG4yPUSazj57DBFnKG@de-2.tr202604.com:443?security=tls&sni=de-2.tr202604.com&fp=&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.184:443#🇩🇪 Германия · Франкфурт · 0 Мбит/с · SS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.198.18:19999#🇱🇺 LU · Walferdange · 0 Мбит/с · SS
+vless://1c0cb392-9cd1-4532-8b11-4e51ea1a11b1@168.113.142.114:9443?security=reality&encryption=none&pbk=vZ22ThhkpXUd5-tY-v5TTrouLHjgYYmeQgqeLt7HRz0&headerType=&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=avoro104.maxleshax.icu&allowInsecure=0#🌐 ? · 0 Мбит/с · Reality · ✅RU
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.178.184:443#🌐 ? · 0 Мбит/с · SS · ✅RU
+vless://fd2d497a-8aa5-4786-a0ef-5ac778d249f3@188.164.156.216:8447?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=www.cooolbox.bg&pbk=H3aBR-zxGnfYG1Ikf85t5CXXluYXCGYXxUA10P1Bmiw&sid=44087498a48b1bce&fp=firefox#🇧🇬 Болгария · Sofia · 0 Мбит/с · Reality · ✅RU
+vless://7dc278be-437f-4688-8a7b-09a487f13a54@b6d31f8a209c-4175-43e9-a2c8-9f601d73be54.2745918063.top:443?flow=xtls-rprx-vision&fp=edge&pbk=rBFyJq1DxoyB3fpe3CKhmqxbtd6ZxXL10MwAk1_AmDk&security=reality&sid=afefc2e3&sni=www.blender.org#🇹🇼 Тайвань · Taipei · 0 Мбит/с · Reality · ✅RU
+vless://b3cf6df0-b91e-4dbd-91c9-9071a2cc208a@38.107.236.20:8444?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=LvK1EUHureBRdN8BO_OuJXwsJ2portu0l73IvszBYVI&security=reality&sid=91b8649d&sni=usa.crynet.top&spx=/&type=tcp#🇺🇸 США · San Francisco · 0 Мбит/с · Reality · ✅RU
+vless://7dc278be-437f-4688-8a7b-09a487f13a54@218.38.146.249:443?flow=xtls-rprx-vision&security=reality&sni=www.mathworks.com&fp=firefox&pbk=oM7hQ5fAGlO5ZXu8S_3LhlKViIVatet-OROLFBrLdAk&sid=a9c59bbc&encryption=none&type=tcp#🇰🇷 Корея · Сеул · 0 Мбит/с · Reality · ✅RU
+vless://b1bf111a-d45f-4529-8461-c97ff9896513@bffe8dx.nl19.velvetoak.icu:443?mode=auto&path=%2Ffee94019256f&security=reality&encryption=none&pbk=9Hldwn6CtiYT5PPS-k57KDwk4tKDjdXWWvlivcSj3gU&fp=firefox&spx=%2F&type=xhttp&sni=bffe8dx.nl19.velvetoak.icu&sid=8546f09abe2477b5#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · Reality
+vless://b1bf111a-d45f-4529-8461-c97ff9896513@1bb0c4t.nl19.velvetoak.icu:443?security=reality&encryption=none&pbk=2yMc-G_gAXg9FzU3NGFuIXdeHw9sHRoDDxOoBBeiRwQ&headerType=none&fp=firefox&spx=%2F&type=tcp&flow=xtls-rprx-vision&sni=1bb0c4t.nl19.velvetoak.icu&sid=e0c65b6bfb585c36#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · Reality
+trojan://Tn9ytcFXsOnbUsJYKJ@de-2.tr202605.com:443?security=tls&fp=&type=tcp#🌐 ? · 0 Мбит/с · TROJAN
