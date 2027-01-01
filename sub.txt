@@ -1,31 +1,26 @@
-#profile-title: ⚡ VPN · 01.01 · до 29 Мбит/с
+#profile-title: ⚡ VPN · 01.01 · до 28 Мбит/с
 #profile-update-interval: 3
 #subscription-autoconnect: 1
 #subscription-autoconnect-type: lowestdelay
 #announce: Отбор 01.01: узлы проверены на реальную скорость и доступ к rutracker.org. Сортировка по скорости. QUIC (Hysteria2) — обход блокировки по SNI.
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999#🇬🇧 Великобритания · Лондон · 29 Мбит/с · SS · ✅RU
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#🇺🇸 США · Лос-Анджелес · 15 Мбит/с · SS · ✅RU
-vless://99324a44-8702-4a01-a400-cecddd6e2e0b@37.32.126.248:443?path=%2F%3Fed%3D2048&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=v2raycdn.dpdns.org&fp=chrome&type=ws&allowInsecure=0&sni=v2raycdn.dpdns.org#🇭🇰 Гонконг · Гонконг · 10 Мбит/с · TLS · ✅RU
-ss://YWVzLTI1Ni1nY206a2JLMFhpNEp0elFBZldFaDNERGJCUQ@45.196.97.184:8388#🇩🇪 Германия · Франкфурт · 7 Мбит/с · SS · ✅RU
-vmess://eyJ2IjoiMiIsInBzIjoiR0Ig8J+HrPCfh6cgfCBAUmF5ZGlrYWx4IHwgRTkwRTQxIiwiYWRkIjoiNTcuMTI4LjE2NC4yMSIsInBvcnQiOiI4MCIsImlkIjoiMjU2ODg5YmQtODdmNy00Y2I1LTg4NDItYzRmZTQyYTExODI5IiwiYWlkIjoiMCIsInNjeSI6ImF1dG8iLCJuZXQiOiJ3cyIsInR5cGUiOiJub25lIiwiaG9zdCI6Imh0dHBzLmh0dHAud3d3Lm5ldC5jb20ucmFtc2V5djIuaXIuIiwicGF0aCI6Ii9kM2QzTG1seVlXNW9iM04wTG1OdmJRPT0/ZWQ9MjU2MCIsInRscyI6IiJ9#🇬🇧 Великобритания · Erith · 6 Мбит/с · VMESS · ✅RU
-hysteria2://VpnjeY@179.61.138.145:36264?sni=de2.jey.cc.cd&insecure=1&obfs=salamander&obfs-password=Telegram@vpnjey#🇩🇪 Германия · Франкфурт · 6 Мбит/с · QUIC · ✅RU
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&insecure=0&sni=171.22.183.158#🇳🇱 Нидерланды · Амстердам · 5 Мбит/с · QUIC · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@47.87.185.136:443#🇩🇪 Германия · Франкфурт · 1 Мбит/с · SS · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.49.18:443#🌐 ? · 1 Мбит/с · SS · ✅RU
-ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.211.63.223:443#🌐 ? · 1 Мбит/с · SS · ✅RU
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpEQURlNXd1OTc3M0syTVJBRnVKNjFD@91.219.23.181:34011?udp=1#🌐 ? · 0 Мбит/с · SS · ✅RU
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8447?insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG&sni=vpn.local#🇪🇸 Испания · Madrid · 9 Мбит/с · QUIC
-hy2://capadm9020594b%3AKKjbJuwtaAZDudnd2ubYKXxL@54.37.136.194:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=U3F5Qzo6mJIVSYwK#🇵🇱 Польша · Вроцлав · 7 Мбит/с · QUIC
-hysteria2://capadm402393c2%3Auk15uClm0Ae650GD90o5vUPU@51.89.194.151:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=z7p1VKRZWIVDbzXl#🇬🇧 Великобритания · London · 7 Мбит/с · QUIC
-hysteria2://capadma26f24cf%3A3ZtQ1zDfeljXsFWQUWI0y5Bi@51.77.217.70:8446?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=f60kKHxrdcf8Ic4W#🇫🇷 Франция · Roubaix · 7 Мбит/с · QUIC
-hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8444?insecure=1&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM&sni=vpn.local#🇨🇦 Канада · Montreal · 7 Мбит/с · QUIC
-hysteria2://capadm0121188a%3A7GwCxrA3X6hhmf5ivbcHqNUl@66.70.179.198:8445?insecure=1&obfs=salamander&obfs-password=KCxd7iT2uwrrWvLM&sni=vpn.local#🇨🇦 Канада · Montreal · 7 Мбит/с · QUIC
-hysteria2://capadma26f24cf%3A3ZtQ1zDfeljXsFWQUWI0y5Bi@51.77.217.70:8447?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=f60kKHxrdcf8Ic4W#🇫🇷 Франция · Roubaix · 6 Мбит/с · QUIC
-hy2://capadm7792ee98%3AF0N5vY8ihGmvjBd8hEKJcuEt@57.131.38.163:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=XeOkp8byYwmJn2rw#🇮🇹 Италия · Милан · 6 Мбит/с · QUIC
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#🇪🇸 Испания · Madrid · 5 Мбит/с · QUIC
-hy2://capadm258b1ab7%3A8RdoQaU08L9NVHgURjbzIxER@95.216.27.15:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DWDmNNRqwYLowEfP#🇫🇮 Финляндия · Хельсинки · 4 Мбит/с · QUIC
-hysteria2://capadmae6e0190%3AiZy3zLesAUKUNuQIN984xVCB@51.15.16.68:8446?insecure=1&obfs=salamander&obfs-password=KdWwvcyQ63AKjTiH&sni=vpn.local#🇳🇱 Нидерланды · Харлем · 4 Мбит/с · QUIC
-hysteria2://capadmae6e0190%3AiZy3zLesAUKUNuQIN984xVCB@51.15.16.68:8445?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=KdWwvcyQ63AKjTiH#🇳🇱 Нидерланды · Харлем · 3 Мбит/с · QUIC
-hysteria2://capadm912be8e6%3AoOFamDlufuLeHFOMNHg5qoj1@212.227.235.66:8444?sni=vpn.local&insecure=1&obfs=salamander&obfs-password=DPFFQi18XEIWDuvG#🇪🇸 Испания · Madrid · 2 Мбит/с · QUIC
-vmess://eyJhZGQiOiJ2aXA2LmV6MDUzNS5jb20iLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZTMyY2JjOWMtMDViZC00NjYzLTkzYTYtOGQ2NDlmM2U4YmUyIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkDhtJvhtI/htI/htJvqnLDqnLDhtIDKgOG0gMm0yaLJqvCfp4EiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9#🇺🇸 США · Dallas · 0 Мбит/с · VMESS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@162.251.61.47:19999?udp=1#🇺🇸 США · Чикаго · 0 Мбит/с · SS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@188.221.79.63:19999#🇬🇧 Великобритания · Лондон · 28 Мбит/с · SS · ✅RU
+trojan://AH5ooSWrR_MBFh2gedqx8c0QrxnMF74J@78.40.209.234:443?security=tls&sni=fl.global-cdn.org&alpn=h2&fp=firefox&type=grpc&serviceName=ajv&grpc-service-name=ajv#🇫🇮 Финляндия · Хельсинки · 21 Мбит/с · TROJAN · ✅RU
+trojan://qo3H1TMZdq3NyjyB8L5LwvwdaFCvu-2j@78.40.209.171:443?insecure=0&security=tls&sni=fl.global-cdn.org&fp=firefox&alpn=h2&type=grpc&authority=&serviceName=ajv&mode=gun#🇫🇮 Финляндия · Хельсинки · 15 Мбит/с · TROJAN · ✅RU
+ss://MjAyMi1ibGFrZTMtYWVzLTEyOC1nY206YktJSGIwQ2dUR2dNZ1JzQk9xSTAydz09@91.110.234.25:8443#🇬🇧 Великобритания · Martlesham · 10 Мбит/с · SS · ✅RU
+hysteria2://6d4abac0-86e6-11ef-83cc-f23c913c8d2b@e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com:443?insecure=1&sni=e96c3741-tmm5c0-tw2fdz-1s824.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 10 Мбит/с · QUIC · ✅RU
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@45.43.206.135:19999#🇺🇸 США · Лос-Анджелес · 9 Мбит/с · SS · ✅RU
+hysteria2://d6e1207c-f41a-11ef-9495-f23c91cfbbc9@05a33aa3-tmm5c0-tzzpok-1sllg.hk3.hyhuawei.com:443?insecure=1&sni=05a33aa3-tmm5c0-tzzpok-1sllg.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 9 Мбит/с · QUIC · ✅RU
+trojan://dc59711e-f5c9-4c4f-a5e7-502a0c785561@216.167.38.175:443?security=tls&sni=216-167-38-175.sslip.io&alpn=http%2F1.1#🇺🇸 США · Лос-Анджелес · 8 Мбит/с · TROJAN · ✅RU
+vmess://eyJhZGQiOiIyMTYuMTY3LjM4LjE3NSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMjE2LTE2Ny0zOC0xNzUuc3NsaXAuaW8iLCJpZCI6ImRjNTk3MTFlLWY1YzktNGM0Zi1hNWU3LTUwMmEwYzc4NTU2MSIsIm5ldCI6IndzIiwicGF0aCI6Ii92bTh3cyIsInBvcnQiOiI4NDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAwODY0REIiLCJzY3kiOiJhdXRvIiwic25pIjoiMjE2LTE2Ny0zOC0xNzUuc3NsaXAuaW8iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#🇺🇸 США · Лос-Анджелес · 8 Мбит/с · VMESS · ✅RU
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsZW5neXVlIQ@vpn.ruby-chatgpt.cn:8313#🇭🇰 Гонконг · Tsim Sha Tsui · 7 Мбит/с · SS · ✅RU
+ss://YWVzLTI1Ni1nY206a2JLMFhpNEp0elFBZldFaDNERGJCUQ@45.196.97.184:8388#🇩🇪 Германия · Франкфурт · 4 Мбит/с · SS · ✅RU
+vless://42c9a9fb-e628-4c33-804a-f97cb022fd80@95.163.211.245:80?type=ws#🇩🇪 Германия · Франкфурт · 3 Мбит/с · TLS · ✅RU
+trojan://gAw2RYwZ4PN4B8LzYzqW80e2ubL8k-0R@80.224.218.8:9433?security=tls&sni=nl3.182.axolab.org&fp=firefox&type=ws&host=nl3.182.axolab.org&path=%2Fchatbot&allowInsecure=0#🇩🇪 Германия · Франкфурт · 1 Мбит/с · TROJAN · ✅RU
+vmess://eyJ2IjogIjIiLCAicHMiOiAi8J-HuPCfh6wgQFYySFVCSVIgfCDaqdin2YbZgduM2q8g2LHZiNiy2KfZhtmHIiwgImFkZCI6ICJzZzIuc3ByZWFkLWRldi5jb20iLCAicG9ydCI6ICI4NDQzIiwgInR5cGUiOiAibm9uZSIsICJpZCI6ICJhYWFmNTNhYi0yN2RhLTQ5NTctYjEzNi1jY2YyNDE0ZGIwYTQiLCAiYWlkIjogIjAiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2E1OTZjMWRiYmQ3MzAvIiwgImhvc3QiOiAic2cyLnNwcmVhZC1kZXYuY29tIiwgInRscyI6ICJ0bHMiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWV9#🇸🇬 Сингапур · Сингапур · 0 Мбит/с · VMESS · ✅RU
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@43.114.176.135:443#🌐 ? · 0 Мбит/с · SS · ✅RU
+vmess://eyJhZGQiOiAiYmU3NThhYTNhN2FhYmRkYS52aXJhLWFpLmRucy44LjguOC44LmlyLXNlcnZpY2UuY29ubmVjdG9vLm15LmlkIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogImljbG91ZC5jb20iLCAiaWQiOiAiMzVhMDEwYjUtMWE0Yi00OWI5LTg1NTAtODUxYzA4M2UxMDZjIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMjA0NCIsICJwcyI6ICLwn4ez8J+HsTI1NTQwNyB8IOKaoe+4j1RlbGVncmFtID0gdC5tZS9Mb25VcF9NIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==#🇳🇱 Нидерланды · Амстердам · 0 Мбит/с · VMESS · ✅RU
+vmess://eyJhZGQiOiIxODguMTE0Ljk5LjEzNyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCBGNjQyREEiLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6Ii0tLSIsInYiOiIyIiwidmNuIjoiIn0=#🌐 ? · 12 Мбит/с · VMESS
+vmess://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJVUyDwn4e68J+HuCB8IEBSYXlkaWthbHggfCAxNTc1NTciLCJzY3kiOiJhdXRvIiwic25pIjoiZ3VhbndhbmcuYXdzbm8uY29tIiwidGxzIjoidGxzIiwidHlwZSI6IiIsInYiOiIyIiwidmNuIjoiIn0=#🌐 ? · 11 Мбит/с · VMESS
+hysteria2://aed1cc24-351d-11ef-ba52-f23c9164ca5d@b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com:443?sni=b503b615-tm96o0-tne5x4-1rfon.hk3.hyhuawei.com&insecure=1#🇭🇰 Гонконг · Central · 7 Мбит/с · QUIC · ✅RU
+hysteria2://ae5338ae-9a70-58c9-3d47-7d54a5675715@bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com:443?sni=bd452e87-tmm5c0-tv7dx2-py5w.hk3.hyhuawei.com#🇭🇰 Гонконг · Central · 6 Мбит/с · QUIC · ✅RU
+hysteria2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com:443?sni=03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com&insecure=1#🇭🇰 Гонконг · Central · 6 Мбит/с · QUIC · ✅RU
